@@ -1,0 +1,10 @@
+{
+  "modid": "sr_sts",
+  "name": "Shattered Realms: Terrain Weaver",
+  "author_list": ["Hoshivel"],
+  "description": "Adds a 3-zone elemental terrain strip, 6 elemental/positional reactions, 16 Terrain Weaver cards, and 4 relics inspired by Shattered Realms. Demo: https://demo.sr.hoshivel.com/?utm_source=sr_sts&utm_medium=mod_about | Site: https://sr.hoshivel.com/?utm_source=sr_sts&utm_medium=mod_about",
+  "version": "0.1.0",
+  "sts_version": "12-18-2022",
+  "mts_version": "3.30.0",
+  "dependencies": ["basemod"]
+}

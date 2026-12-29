@@ -1,0 +1,30 @@
+{
+  "sr_sts:AstrolabeShard": {
+    "NAME": "Astrolabe Shard",
+    "FLAVOR": "A fractured brass ring still humming with the pulse of three realms.",
+    "DESCRIPTIONS": [
+      "At the start of combat, sow Vine in the Center zone for 2 turns. Gain 3 Block on your first reaction each turn."
+    ]
+  },
+  "sr_sts:CinderLens": {
+    "NAME": "Cinder Lens",
+    "FLAVOR": "Every spark caught inside its glass flares like a hearthstone.",
+    "DESCRIPTIONS": [
+      "Wildfire Spread and Vine Burn Detonation deal 4 additional damage."
+    ]
+  },
+  "sr_sts:GlacialCore": {
+    "NAME": "Glacial Core",
+    "FLAVOR": "Cold enough to silence embers, fragile enough to ring like a bell.",
+    "DESCRIPTIONS": [
+      "Frost Freeze Shatter deals 5 additional damage."
+    ]
+  },
+  "sr_sts:ShatteredSeed": {
+    "NAME": "Shattered Seed",
+    "FLAVOR": "Even in barren ash, the Shattered Realms Tree remembers how to bend space.",
+    "DESCRIPTIONS": [
+      "Steam Cloud grants 4 Block. Rift Wall Slam and Edge Fall deal 4 additional damage."
+    ]
+  }
+}

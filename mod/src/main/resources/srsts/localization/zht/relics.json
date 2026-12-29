@@ -1,0 +1,30 @@
+{
+  "sr_sts:AstrolabeShard": {
+    "NAME": "星盤碎片",
+    "FLAVOR": "斷裂的黃銅環仍以三座槽位的脈動低鳴。",
+    "DESCRIPTIONS": [
+      "戰鬥開始時，在中央槽位播下 2 回合荊棘。每回合首次觸發反應時獲得 3 點格擋。"
+    ]
+  },
+  "sr_sts:CinderLens": {
+    "NAME": "餘燼透鏡",
+    "FLAVOR": "落入鏡中的每一點火星都如爐心般熾烈。",
+    "DESCRIPTIONS": [
+      "野火蔓延與荊棘燃爆額外造成 4 點傷害。"
+    ]
+  },
+  "sr_sts:GlacialCore": {
+    "NAME": "寒冰核心",
+    "FLAVOR": "寒意足以封住餘燼，脆弱得如鐘磬般清響。",
+    "DESCRIPTIONS": [
+      "寒霜碎裂額外造成 5 點傷害。"
+    ]
+  },
+  "sr_sts:ShatteredSeed": {
+    "NAME": "碎界之種",
+    "FLAVOR": "即便在焦土之中，碎界樹仍記得如何折疊空間。",
+    "DESCRIPTIONS": [
+      "蒸氣雲反應給予 4 點格擋。界躍撞牆與界躍墜界額外造成 4 點傷害。"
+    ]
+  }
+}

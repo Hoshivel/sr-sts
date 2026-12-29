@@ -1,0 +1,82 @@
+{
+  "sr_sts:SparkStrike": {
+    "NAME": "Spark Strike",
+    "DESCRIPTION": "Deal !D! damage. Ignite the target zone with Flame for !M! turns.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Ignite the target zone with Flame for !M! turns."
+  },
+  "sr_sts:FrostWard": {
+    "NAME": "Frost Ward",
+    "DESCRIPTION": "Gain !B! Block. Apply Frost to the target zone for !M! turns.",
+    "UPGRADE_DESCRIPTION": "Gain !B! Block. Apply Frost to the target zone for !M! turns."
+  },
+  "sr_sts:RiftShove": {
+    "NAME": "Rift Shove",
+    "DESCRIPTION": "Deal !D! damage. Push the enemy right (+1).",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Push the enemy right (+1)."
+  },
+  "sr_sts:ThornSprout": {
+    "NAME": "Thorn Sprout",
+    "DESCRIPTION": "Gain !B! Block. Sow Vine on the target zone for !M! turns.",
+    "UPGRADE_DESCRIPTION": "Gain !B! Block. Sow Vine on the target zone for !M! turns."
+  },
+  "sr_sts:CinderSweep": {
+    "NAME": "Cinder Sweep",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. Ignite all 3 zones with Flame.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage to ALL enemies. Ignite all 3 zones with Flame."
+  },
+  "sr_sts:GlacialLance": {
+    "NAME": "Glacial Lance",
+    "DESCRIPTION": "Deal !D! damage. Apply Frost and 1 Frost stack to the target zone.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Apply Frost and 1 Frost stack to the target zone."
+  },
+  "sr_sts:StoneBulwark": {
+    "NAME": "Stone Bulwark",
+    "DESCRIPTION": "Gain !B! Block. Raise a Wall on the target zone for !M! turns.",
+    "UPGRADE_DESCRIPTION": "Gain !B! Block. Raise a Wall on the target zone for !M! turns."
+  },
+  "sr_sts:GalePulseLeft": {
+    "NAME": "Gale Pulse",
+    "DESCRIPTION": "Deal !D! damage. Push the enemy left (-1).",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Push the enemy left (-1)."
+  },
+  "sr_sts:BriarSnare": {
+    "NAME": "Briar Snare",
+    "DESCRIPTION": "Gain !B! Block. Apply Vine to the target zone for !M! turns.",
+    "UPGRADE_DESCRIPTION": "Gain !B! Block. Apply Vine to the target zone for !M! turns."
+  },
+  "sr_sts:WildfireArc": {
+    "NAME": "Wildfire Arc",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. Trigger Wildfire Spread across all zones.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage to ALL enemies. Trigger Wildfire Spread across all zones."
+  },
+  "sr_sts:MistVeil": {
+    "NAME": "Mist Veil",
+    "DESCRIPTION": "Gain !B! Block. Collide Flame and Frost to conjure a Steam Cloud.",
+    "UPGRADE_DESCRIPTION": "Gain !B! Block. Collide Flame and Frost to conjure a Steam Cloud."
+  },
+  "sr_sts:RiftRam": {
+    "NAME": "Rift Ram",
+    "DESCRIPTION": "Deal !D! damage. Raise a Wall to the right and push the enemy into it.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Raise a Wall to the right and push the enemy into it."
+  },
+  "sr_sts:ShatterSpike": {
+    "NAME": "Shatter Spike",
+    "DESCRIPTION": "Deal !D! damage. Shatter frozen enemies for !M! bonus damage.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage. Shatter frozen enemies for !M! bonus damage."
+  },
+  "sr_sts:SolarCataclysm": {
+    "NAME": "Solar Cataclysm",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies. Sow Vine then detonate Flame across all zones.",
+    "UPGRADE_DESCRIPTION": "Deal !D! damage to ALL enemies. Sow Vine then detonate Flame across all zones."
+  },
+  "sr_sts:PermafrostCore": {
+    "NAME": "Permafrost Core",
+    "DESCRIPTION": "Increase Shatter damage by !M!. Apply Frost to all 3 zones.",
+    "UPGRADE_DESCRIPTION": "Increase Shatter damage by !M!. Apply Frost to all 3 zones."
+  },
+  "sr_sts:ShatteredConvergence": {
+    "NAME": "Shattered Convergence",
+    "DESCRIPTION": "Gain !B! Block. Raise a right Wall, ignite Center, push ALL enemies right.",
+    "UPGRADE_DESCRIPTION": "Gain !B! Block. Raise a right Wall, ignite Center, push ALL enemies right."
+  }
+}

@@ -1,0 +1,12 @@
+dist/
+.gradle/
+core/.gradle/
+core/build/
+build/
+target/
+mod/target/
+node_modules/
+lib/
+mod/lib/
+*.log
+.DS_Store

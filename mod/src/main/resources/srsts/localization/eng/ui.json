@@ -1,0 +1,60 @@
+{
+  "sr_sts:AboutHub": {
+    "TEXT": [
+      "Shattered Realms: Terrain Weaver v0.1.0",
+      "3-zone elemental terrain strip & 6 reactions",
+      "Play Web Demo",
+      "Official Site",
+      "sr-mc (Minecraft)",
+      "sr-mini (2D)",
+      "sr-wallpaper",
+      "GitHub Issues"
+    ]
+  },
+  "sr_sts:Overlay": {
+    "TEXT": [
+      "Terrain Strip",
+      "STEAM",
+      "Trigger reactions across zones to chain bonus effects."
+    ]
+  },
+  "sr_sts:Zones": {
+    "TEXT": [
+      "Left",
+      "Center",
+      "Right"
+    ]
+  },
+  "sr_sts:Reactions": {
+    "TEXT": [
+      "Wildfire Spread",
+      "Vine Burn Detonation",
+      "Frost Freeze Shatter",
+      "Steam Cloud",
+      "Rift Wall Slam",
+      "Rift Edge Fall"
+    ]
+  },
+  "sr_sts:Keywords": {
+    "TEXT": [
+      "Flame",
+      "flame,wildfire",
+      "Elemental terrain. Reapplying Flame spreads Wildfire to adjacent zones. Collides with Vine or Frost.",
+      "Frost",
+      "frost,shatter",
+      "Adds Frost stacks. At 2 stacks enemies freeze; the next Frost hit triggers Shatter.",
+      "Wall",
+      "wall",
+      "Structural barrier. Pushing an enemy into a Wall triggers Rift Wall Slam and Vulnerable.",
+      "Vine",
+      "vine,detonation",
+      "Deals damage each turn and triggers Vine Burn Detonation when struck by Flame.",
+      "Steam Cloud",
+      "steam",
+      "Formed when Flame collides with Frost. Clears both terrains and weakens enemies in the zone.",
+      "Rift",
+      "rift",
+      "Directional push effect that triggers Wall Slam against barriers or Edge Fall past zones 0 and 2."
+    ]
+  }
+}
