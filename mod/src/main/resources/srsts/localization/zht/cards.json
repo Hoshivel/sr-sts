@@ -1,0 +1,82 @@
+{
+  "sr_sts:SparkStrike": {
+    "NAME": "火星打擊",
+    "DESCRIPTION": "造成 !D! 點傷害。對目標槽位施加 !M! 回合烈焰。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 點傷害。對目標槽位施加 !M! 回合烈焰。"
+  },
+  "sr_sts:FrostWard": {
+    "NAME": "寒霜守禦",
+    "DESCRIPTION": "獲得 !B! 點格擋。對目標槽位施加 !M! 回合寒霜。",
+    "UPGRADE_DESCRIPTION": "獲得 !B! 點格擋。對目標槽位施加 !M! 回合寒霜。"
+  },
+  "sr_sts:RiftShove": {
+    "NAME": "界躍推擊",
+    "DESCRIPTION": "造成 !D! 點傷害。將敵人向右推離（+1）。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 點傷害。將敵人向右推離（+1）。"
+  },
+  "sr_sts:ThornSprout": {
+    "NAME": "荊棘萌發",
+    "DESCRIPTION": "獲得 !B! 點格擋。在目標槽位播下 !M! 回合荊棘。",
+    "UPGRADE_DESCRIPTION": "獲得 !B! 點格擋。在目標槽位播下 !M! 回合荊棘。"
+  },
+  "sr_sts:CinderSweep": {
+    "NAME": "餘燼橫掃",
+    "DESCRIPTION": "對所有敵人造成 !D! 點傷害。點燃全部 3 個槽位。",
+    "UPGRADE_DESCRIPTION": "對所有敵人造成 !D! 點傷害。點燃全部 3 個槽位。"
+  },
+  "sr_sts:GlacialLance": {
+    "NAME": "冰槍貫穿",
+    "DESCRIPTION": "造成 !D! 點傷害。對目標槽位施加寒霜與 1 層寒霜層數。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 點傷害。對目標槽位施加寒霜與 1 層寒霜層數。"
+  },
+  "sr_sts:StoneBulwark": {
+    "NAME": "石壁堡壘",
+    "DESCRIPTION": "獲得 !B! 點格擋。在目標槽位築起 !M! 回合石牆。",
+    "UPGRADE_DESCRIPTION": "獲得 !B! 點格擋。在目標槽位築起 !M! 回合石牆。"
+  },
+  "sr_sts:GalePulseLeft": {
+    "NAME": "疾風脈衝",
+    "DESCRIPTION": "造成 !D! 點傷害。將敵人向左推離（-1）。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 點傷害。將敵人向左推離（-1）。"
+  },
+  "sr_sts:BriarSnare": {
+    "NAME": "蔓棘束縛",
+    "DESCRIPTION": "獲得 !B! 點格擋。對目標槽位施加 !M! 回合荊棘。",
+    "UPGRADE_DESCRIPTION": "獲得 !B! 點格擋。對目標槽位施加 !M! 回合荊棘。"
+  },
+  "sr_sts:WildfireArc": {
+    "NAME": "野火弧光",
+    "DESCRIPTION": "對所有敵人造成 !D! 點傷害。在所有槽位觸發野火蔓延。",
+    "UPGRADE_DESCRIPTION": "對所有敵人造成 !D! 點傷害。在所有槽位觸發野火蔓延。"
+  },
+  "sr_sts:MistVeil": {
+    "NAME": "蒸氣帷幕",
+    "DESCRIPTION": "獲得 !B! 點格擋。碰撞烈焰與寒霜生成蒸氣雲。",
+    "UPGRADE_DESCRIPTION": "獲得 !B! 點格擋。碰撞烈焰與寒霜生成蒸氣雲。"
+  },
+  "sr_sts:RiftRam": {
+    "NAME": "界躍衝撞",
+    "DESCRIPTION": "造成 !D! 點傷害。在右側築起石牆並將敵人撞向石牆。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 點傷害。在右側築起石牆並將敵人撞向石牆。"
+  },
+  "sr_sts:ShatterSpike": {
+    "NAME": "碎冰尖刺",
+    "DESCRIPTION": "造成 !D! 點傷害。擊碎凍結敵人造成 !M! 點額外傷害。",
+    "UPGRADE_DESCRIPTION": "造成 !D! 點傷害。擊碎凍結敵人造成 !M! 點額外傷害。"
+  },
+  "sr_sts:SolarCataclysm": {
+    "NAME": "日冕災變",
+    "DESCRIPTION": "對所有敵人造成 !D! 點傷害。在所有槽位播下荊棘並以烈焰引爆。",
+    "UPGRADE_DESCRIPTION": "對所有敵人造成 !D! 點傷害。在所有槽位播下荊棘並以烈焰引爆。"
+  },
+  "sr_sts:PermafrostCore": {
+    "NAME": "永凍核心",
+    "DESCRIPTION": "寒霜碎裂傷害永久提高 !M! 點。對全部 3 個槽位施加寒霜。",
+    "UPGRADE_DESCRIPTION": "寒霜碎裂傷害永久提高 !M! 點。對全部 3 個槽位施加寒霜。"
+  },
+  "sr_sts:ShatteredConvergence": {
+    "NAME": "碎界匯流",
+    "DESCRIPTION": "獲得 !B! 點格擋。右側築牆、中央點燃並將所有敵人向右推離。",
+    "UPGRADE_DESCRIPTION": "獲得 !B! 點格擋。右側築牆、中央點燃並將所有敵人向右推離。"
+  }
+}

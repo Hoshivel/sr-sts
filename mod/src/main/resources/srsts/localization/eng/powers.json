@@ -1,0 +1,32 @@
+{
+  "sr_sts:Flame": {
+    "NAME": "Flame",
+    "DESCRIPTIONS": [
+      "Elemental terrain. Reapplying Flame triggers Wildfire Spread. Collides with Vine or Frost."
+    ]
+  },
+  "sr_sts:Frost": {
+    "NAME": "Frost",
+    "DESCRIPTIONS": [
+      "Elemental terrain. Adds Frost stacks; 2 stacks freeze enemies, and further hits Shatter."
+    ]
+  },
+  "sr_sts:Wall": {
+    "NAME": "Wall",
+    "DESCRIPTIONS": [
+      "Structural barrier. Enemies pushed into a Wall suffer Rift Wall Slam and Vulnerable."
+    ]
+  },
+  "sr_sts:Vine": {
+    "NAME": "Vine",
+    "DESCRIPTIONS": [
+      "Living thicket. Deals turn-end damage and detonates explosively when ignited by Flame."
+    ]
+  },
+  "sr_sts:SteamCloud": {
+    "NAME": "Steam Cloud",
+    "DESCRIPTIONS": [
+      "Conjured when Flame meets Frost. Clears both terrains and applies Weak to enemies in the zone."
+    ]
+  }
+}

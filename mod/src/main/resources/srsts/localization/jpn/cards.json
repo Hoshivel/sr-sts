@@ -1,0 +1,82 @@
+{
+  "sr_sts:SparkStrike": {
+    "NAME": "火花ストライク",
+    "DESCRIPTION": "!D! ダメージを与える。対象ゾーンに炎を !M! ターン付与する。",
+    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。対象ゾーンに炎を !M! ターン付与する。"
+  },
+  "sr_sts:FrostWard": {
+    "NAME": "氷霜の守り",
+    "DESCRIPTION": "ブロック !B! を得る。対象ゾーンに氷霜を !M! ターン付与する。",
+    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。対象ゾーンに氷霜を !M! ターン付与する。"
+  },
+  "sr_sts:RiftShove": {
+    "NAME": "界躍の押し出し",
+    "DESCRIPTION": "!D! ダメージを与える。敵を右に押し出す（+1）。",
+    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。敵を右に押し出す（+1）。"
+  },
+  "sr_sts:ThornSprout": {
+    "NAME": "茨の芽吹き",
+    "DESCRIPTION": "ブロック !B! を得る。対象ゾーンに茨を !M! ターン展開する。",
+    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。対象ゾーンに茨を !M! ターン展開する。"
+  },
+  "sr_sts:CinderSweep": {
+    "NAME": "残り火の薙ぎ払い",
+    "DESCRIPTION": "敵全体に !D! ダメージを与える。全 3 ゾーンを炎で包む。",
+    "UPGRADE_DESCRIPTION": "敵全体に !D! ダメージを与える。全 3 ゾーンを炎で包む。"
+  },
+  "sr_sts:GlacialLance": {
+    "NAME": "氷槍穿孔",
+    "DESCRIPTION": "!D! ダメージを与える。対象ゾーンに氷霜と氷霜スタック 1 を付与する。",
+    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。対象ゾーンに氷霜と氷霜スタック 1 を付与する。"
+  },
+  "sr_sts:StoneBulwark": {
+    "NAME": "石壁の砦",
+    "DESCRIPTION": "ブロック !B! を得る。対象ゾーンに石壁を !M! ターン築く。",
+    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。対象ゾーンに石壁を !M! ターン築く。"
+  },
+  "sr_sts:GalePulseLeft": {
+    "NAME": "疾風パルス",
+    "DESCRIPTION": "!D! ダメージを与える。敵を左に押し出す（-1）。",
+    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。敵を左に押し出す（-1）。"
+  },
+  "sr_sts:BriarSnare": {
+    "NAME": "茨の絡み",
+    "DESCRIPTION": "ブロック !B! を得る。対象ゾーンに茨を !M! ターン付与する。",
+    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。対象ゾーンに茨を !M! ターン付与する。"
+  },
+  "sr_sts:WildfireArc": {
+    "NAME": "野火の弧",
+    "DESCRIPTION": "敵全体に !D! ダメージを与える。全ゾーンで野火拡散を起こす。",
+    "UPGRADE_DESCRIPTION": "敵全体に !D! ダメージを与える。全ゾーンで野火拡散を起こす。"
+  },
+  "sr_sts:MistVeil": {
+    "NAME": "蒸気の帳",
+    "DESCRIPTION": "ブロック !B! を得る。炎と氷霜を衝突させて蒸気雲を発生させる。",
+    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。炎と氷霜を衝突させて蒸気雲を発生させる。"
+  },
+  "sr_sts:RiftRam": {
+    "NAME": "界躍突撃",
+    "DESCRIPTION": "!D! ダメージを与える。右側に石壁を築き、敵を叩きつける。",
+    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。右側に石壁を築き、敵を叩きつける。"
+  },
+  "sr_sts:ShatterSpike": {
+    "NAME": "砕氷の棘",
+    "DESCRIPTION": "!D! ダメージを与える。凍結した敵を粉砕し !M! 追加ダメージ。",
+    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。凍結した敵を粉砕し !M! 追加ダメージ。"
+  },
+  "sr_sts:SolarCataclysm": {
+    "NAME": "日冕の大災",
+    "DESCRIPTION": "敵全体に !D! ダメージ。全ゾーンに茨を展開し炎で起爆する。",
+    "UPGRADE_DESCRIPTION": "敵全体に !D! ダメージ。全ゾーンに茨を展開し炎で起爆する。"
+  },
+  "sr_sts:PermafrostCore": {
+    "NAME": "永久凍土の核",
+    "DESCRIPTION": "氷霜粉砕ダメージを永続で +!M!。全 3 ゾーンに氷霜を付与する。",
+    "UPGRADE_DESCRIPTION": "氷霜粉砕ダメージを永続で +!M!。全 3 ゾーンに氷霜を付与する。"
+  },
+  "sr_sts:ShatteredConvergence": {
+    "NAME": "砕界収束",
+    "DESCRIPTION": "ブロック !B! を得る。右端に石壁、中央に炎を展開し全敵を右に押す。",
+    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。右端に石壁、中央に炎を展開し全敵を右に押す。"
+  }
+}

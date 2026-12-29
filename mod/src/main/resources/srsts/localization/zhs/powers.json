@@ -1,0 +1,32 @@
+{
+  "sr_sts:Flame": {
+    "NAME": "烈焰",
+    "DESCRIPTIONS": [
+      "元素地形。重复施加烈焰会触发野火蔓延，与荆棘或寒霜碰撞会引发反应。"
+    ]
+  },
+  "sr_sts:Frost": {
+    "NAME": "寒霜",
+    "DESCRIPTIONS": [
+      "元素地形。叠加寒霜层数；达 2 层冻结敌人，再次命中触发寒霜碎裂。"
+    ]
+  },
+  "sr_sts:Wall": {
+    "NAME": "石墙",
+    "DESCRIPTIONS": [
+      "结构障碍。敌人被推向石墙时触发界跃撞墙并获得易伤。"
+    ]
+  },
+  "sr_sts:Vine": {
+    "NAME": "荆棘",
+    "DESCRIPTIONS": [
+      "生长地形。回合结束时造成伤害，遭遇烈焰时会引爆荆棘燃爆。"
+    ]
+  },
+  "sr_sts:SteamCloud": {
+    "NAME": "蒸汽云",
+    "DESCRIPTIONS": [
+      "烈焰与寒霜碰撞生成。清除双方地形并对该槽位敌人施加虚弱。"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "sr-sts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shattered Realms: Terrain Weaver — Slay the Spire Java 8 / ModTheSpire + BaseMod mod",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "gen:assets": "node scripts/gen-assets.mjs",
+    "check:assets": "node scripts/gen-assets.mjs --check",
+    "verify": "node scripts/verify-mod.mjs",
+    "build:core": "gradle --no-daemon -p core test build",
+    "test": "npm run check:assets && npm run verify"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
