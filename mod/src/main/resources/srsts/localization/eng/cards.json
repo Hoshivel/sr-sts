@@ -1,82 +1,146 @@
 {
-  "sr_sts:SparkStrike": {
-    "NAME": "Spark Strike",
-    "DESCRIPTION": "Deal !D! damage. Ignite the target zone with Flame for !M! turns.",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage. Ignite the target zone with Flame for !M! turns."
-  },
   "sr_sts:FrostWard": {
     "NAME": "Frost Ward",
-    "DESCRIPTION": "Gain !B! Block. Apply Frost to the target zone for !M! turns.",
-    "UPGRADE_DESCRIPTION": "Gain !B! Block. Apply Frost to the target zone for !M! turns."
-  },
-  "sr_sts:RiftShove": {
-    "NAME": "Rift Shove",
-    "DESCRIPTION": "Deal !D! damage. Push the enemy right (+1).",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage. Push the enemy right (+1)."
-  },
-  "sr_sts:ThornSprout": {
-    "NAME": "Thorn Sprout",
-    "DESCRIPTION": "Gain !B! Block. Sow Vine on the target zone for !M! turns.",
-    "UPGRADE_DESCRIPTION": "Gain !B! Block. Sow Vine on the target zone for !M! turns."
-  },
-  "sr_sts:CinderSweep": {
-    "NAME": "Cinder Sweep",
-    "DESCRIPTION": "Deal !D! damage to ALL enemies. Ignite all 3 zones with Flame.",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage to ALL enemies. Ignite all 3 zones with Flame."
+    "DESCRIPTION": "Gain !B! Block. Lay sr_sts:frost at Center Z2 for !M! turns and apply 1 sr_sts:frost_mark to enemies there."
   },
   "sr_sts:GlacialLance": {
     "NAME": "Glacial Lance",
-    "DESCRIPTION": "Deal !D! damage. Apply Frost and 1 Frost stack to the target zone.",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage. Apply Frost and 1 Frost stack to the target zone."
+    "DESCRIPTION": "Deal !D! damage. Lay sr_sts:frost and apply !M! sr_sts:frost_mark ( 3 stacks trigger sr_sts:permafrost_shatter )."
   },
-  "sr_sts:StoneBulwark": {
-    "NAME": "Stone Bulwark",
-    "DESCRIPTION": "Gain !B! Block. Raise a Wall on the target zone for !M! turns.",
-    "UPGRADE_DESCRIPTION": "Gain !B! Block. Raise a Wall on the target zone for !M! turns."
+  "sr_sts:BlizzardApproaches": {
+    "NAME": "Blizzard Approaches",
+    "DESCRIPTION": "Gain !B! Block. Lay sr_sts:frost across the target and adjacent zones and apply !M! sr_sts:frost_mark ."
   },
-  "sr_sts:GalePulseLeft": {
-    "NAME": "Gale Pulse",
-    "DESCRIPTION": "Deal !D! damage. Push the enemy left (-1).",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage. Push the enemy left (-1)."
-  },
-  "sr_sts:BriarSnare": {
-    "NAME": "Briar Snare",
-    "DESCRIPTION": "Gain !B! Block. Apply Vine to the target zone for !M! turns.",
-    "UPGRADE_DESCRIPTION": "Gain !B! Block. Apply Vine to the target zone for !M! turns."
-  },
-  "sr_sts:WildfireArc": {
-    "NAME": "Wildfire Arc",
-    "DESCRIPTION": "Deal !D! damage to ALL enemies. Trigger Wildfire Spread across all zones.",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage to ALL enemies. Trigger Wildfire Spread across all zones."
-  },
-  "sr_sts:MistVeil": {
-    "NAME": "Mist Veil",
-    "DESCRIPTION": "Gain !B! Block. Collide Flame and Frost to conjure a Steam Cloud.",
-    "UPGRADE_DESCRIPTION": "Gain !B! Block. Collide Flame and Frost to conjure a Steam Cloud."
-  },
-  "sr_sts:RiftRam": {
-    "NAME": "Rift Ram",
-    "DESCRIPTION": "Deal !D! damage. Raise a Wall to the right and push the enemy into it.",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage. Raise a Wall to the right and push the enemy into it."
+  "sr_sts:CrystalGuard": {
+    "NAME": "Crystal Guard",
+    "DESCRIPTION": "Gain !B! Block. Lay sr_sts:frost at Center Z2 and gain !M! additional Block per sr_sts:frost zone."
   },
   "sr_sts:ShatterSpike": {
     "NAME": "Shatter Spike",
-    "DESCRIPTION": "Deal !D! damage. Shatter frozen enemies for !M! bonus damage.",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage. Shatter frozen enemies for !M! bonus damage."
+    "DESCRIPTION": "Deal !D! damage and apply 1 sr_sts:frost_mark . If target has 2+ stacks or is Frozen, trigger sr_sts:permafrost_shatter for !M! damage."
+  },
+  "sr_sts:WhiteLotusHymn": {
+    "NAME": "White Lotus Hymn",
+    "DESCRIPTION": "Gain !B! Block. If any zone has sr_sts:frost , heal !M! HP and apply 1 sr_sts:frost_mark to enemies on sr_sts:frost ."
+  },
+  "sr_sts:EternalFrost": {
+    "NAME": "Eternal Frost",
+    "DESCRIPTION": "Lay sr_sts:frost on all 5 zones. Increase sr_sts:permafrost_shatter damage by !M! and apply 1 sr_sts:frost_mark at turn start."
+  },
+  "sr_sts:SparkStrike": {
+    "NAME": "Spark Strike",
+    "DESCRIPTION": "Deal !D! damage. Lay sr_sts:flame for !M! turns, igniting sr_sts:wildfire on Vine or Flame."
+  },
+  "sr_sts:CinderSweep": {
+    "NAME": "Cinder Sweep",
+    "DESCRIPTION": "Deal !D! damage and lay sr_sts:flame for !M! turns across the target and adjacent zones."
+  },
+  "sr_sts:BlazingStarlance": {
+    "NAME": "Blazing Starlance",
+    "DESCRIPTION": "Deal !D! damage. Scorch the target zone and the next zone right with sr_sts:flame for !M! turns."
+  },
+  "sr_sts:EmberReclaim": {
+    "NAME": "Ember Reclaim",
+    "DESCRIPTION": "Gain !B! Block and apply !M! sr_sts:wildfire burn at Center Z2. If any zone has sr_sts:flame , gain [E] ."
+  },
+  "sr_sts:WildfireArc": {
+    "NAME": "Wildfire Arc",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies and ignite sr_sts:flame across all 5 zones for !M! turns."
+  },
+  "sr_sts:FlameBladeDescent": {
+    "NAME": "Flame Blade Descent",
+    "DESCRIPTION": "Deal !D! damage and gain !M! sr_sts:phoenix_ember . If target is burning or on sr_sts:flame , spread sr_sts:wildfire ."
+  },
+  "sr_sts:PhoenixAscension": {
+    "NAME": "Phoenix Ascension",
+    "DESCRIPTION": "Gain !M! sr_sts:phoenix_ember . Increase sr_sts:wildfire damage by !M! and survive one fatal blow per combat."
+  },
+  "sr_sts:RiftShove": {
+    "NAME": "Rift Shove",
+    "DESCRIPTION": "Deal !D! damage and sr_sts:rift push the enemy !M! zone(s) right, triggering sr_sts:wall_slam or sr_sts:briar_bind ."
+  },
+  "sr_sts:GalePulseLeft": {
+    "NAME": "Gale Pulse",
+    "DESCRIPTION": "Deal !D! damage and sr_sts:rift push the enemy !M! zone(s) left across the 5-zone battlefield."
+  },
+  "sr_sts:VantageLeap": {
+    "NAME": "Vantage Leap",
+    "DESCRIPTION": "Gain !B! Block. Elevate Center Z2 to sr_sts:high_ground ( +25% attack damage ) for !M! turns."
+  },
+  "sr_sts:ShadowBlade": {
+    "NAME": "Shadow Blade",
+    "DESCRIPTION": "Deal !D! damage. Gains double sr_sts:high_ground bonus ( +50% ) when attacking from elevated vantage."
+  },
+  "sr_sts:RiftRam": {
+    "NAME": "Rift Ram",
+    "DESCRIPTION": "Erect a sr_sts:wall ahead of target for !M! turns, deal !D! damage, and sr_sts:rift push right for sr_sts:wall_slam ."
+  },
+  "sr_sts:AbyssalSnipe": {
+    "NAME": "Abyssal Snipe",
+    "DESCRIPTION": "Carve the next zone into a sr_sts:chasm ( -1 ), deal !D! damage, and sr_sts:rift push target !M! zone(s) right."
+  },
+  "sr_sts:AllShadowsAsOne": {
+    "NAME": "All Shadows as One",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies and sr_sts:rift push them outward !M! zone(s) toward walls, vines, or edges."
+  },
+  "sr_sts:ThornSprout": {
+    "NAME": "Thorn Sprout",
+    "DESCRIPTION": "Gain !B! Block. Lay sr_sts:vine for !M! turns and apply sr_sts:briar_root to the target."
+  },
+  "sr_sts:BriarSnare": {
+    "NAME": "Briar Snare",
+    "DESCRIPTION": "Gain !B! Block. Lay sr_sts:vine for !M! turns, applying sr_sts:briar_root and 1 Weak."
+  },
+  "sr_sts:StoneBulwark": {
+    "NAME": "Stone Bulwark",
+    "DESCRIPTION": "Gain !B! Block and erect a sr_sts:wall barrier beside the target for !M! turns."
+  },
+  "sr_sts:VenomPierce": {
+    "NAME": "Venom Pierce",
+    "DESCRIPTION": "Deal !D! damage, plus !M! per sr_sts:vine zone and !M! extra if the target has sr_sts:briar_root ."
+  },
+  "sr_sts:ParasiticSpread": {
+    "NAME": "Parasitic Spread",
+    "DESCRIPTION": "Gain !B! Block and grow sr_sts:vine for !M! turns across the target and adjacent zones."
+  },
+  "sr_sts:ThornBulwark": {
+    "NAME": "Thorn Bulwark",
+    "DESCRIPTION": "Gain !M! Block whenever sr_sts:briar_bind or Bleed deals damage. Plant sr_sts:vine at Center each turn."
+  },
+  "sr_sts:StarDevouringBramble": {
+    "NAME": "Star-Devouring Bramble",
+    "DESCRIPTION": "Fill all empty zones with sr_sts:vine . Deal !D! damage ( + !M! per sr_sts:vine zone ) and apply sr_sts:briar_root to ALL enemies."
+  },
+  "sr_sts:AshCatalyst": {
+    "NAME": "Ash Catalyst",
+    "DESCRIPTION": "Gain !B! Block and lay sr_sts:ash for !M! turns. Triggers sr_sts:electrified_mist on Steam or Frost."
+  },
+  "sr_sts:StormConduit": {
+    "NAME": "Storm Conduit",
+    "DESCRIPTION": "Deal !D! damage and charge the zone with sr_sts:storm for !M! turns, arcing sr_sts:electrified_mist ."
+  },
+  "sr_sts:MistVeil": {
+    "NAME": "Mist Veil",
+    "DESCRIPTION": "Gain !B! Block. Collide sr_sts:flame and sr_sts:frost at Center Z2 to guarantee sr_sts:steam_meltdown for !M! turns."
+  },
+  "sr_sts:CinderMistAlchemy": {
+    "NAME": "Cinder-Mist Alchemy",
+    "DESCRIPTION": "Gain !B! Block. Spread Steam Veil across Zones 1-3 for !M! turns and ignite sr_sts:ash for sr_sts:electrified_mist ."
+  },
+  "sr_sts:TempestArc": {
+    "NAME": "Tempest Arc",
+    "DESCRIPTION": "Deal !D! damage to ALL enemies and discharge sr_sts:storm for !M! turns through connected Steam and Frost zones."
   },
   "sr_sts:SolarCataclysm": {
     "NAME": "Solar Cataclysm",
-    "DESCRIPTION": "Deal !D! damage to ALL enemies. Sow Vine then detonate Flame across all zones.",
-    "UPGRADE_DESCRIPTION": "Deal !D! damage to ALL enemies. Sow Vine then detonate Flame across all zones."
-  },
-  "sr_sts:PermafrostCore": {
-    "NAME": "Permafrost Core",
-    "DESCRIPTION": "Increase Shatter damage by !M!. Apply Frost to all 3 zones.",
-    "UPGRADE_DESCRIPTION": "Increase Shatter damage by !M!. Apply Frost to all 3 zones."
+    "DESCRIPTION": "Seed sr_sts:vine then unleash sr_sts:flame for !M! turns across all 5 zones, dealing !D! damage and cascading sr_sts:wildfire ."
   },
   "sr_sts:ShatteredConvergence": {
     "NAME": "Shattered Convergence",
-    "DESCRIPTION": "Gain !B! Block. Raise a right Wall, ignite Center, push ALL enemies right.",
-    "UPGRADE_DESCRIPTION": "Gain !B! Block. Raise a right Wall, ignite Center, push ALL enemies right."
+    "DESCRIPTION": "Gain !B! Block. Raise sr_sts:wall at Z4, sr_sts:frost at Z0, sr_sts:flame at Z2 for !M! turns, and sr_sts:rift push ALL enemies right."
+  },
+  "sr_sts:WorldTreeSanctuary": {
+    "NAME": "Shattered Realms Tree Sanctuary",
+    "DESCRIPTION": "Channel the Shattered Realms Tree: gain sr_sts:high_ground , + !M! damage and + !M! Block on EVERY elemental reaction."
   }
 }

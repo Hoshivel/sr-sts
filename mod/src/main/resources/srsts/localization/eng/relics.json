@@ -1,30 +1,72 @@
 {
   "sr_sts:AstrolabeShard": {
     "NAME": "Astrolabe Shard",
-    "FLAVOR": "A fractured brass ring still humming with the pulse of three realms.",
+    "FLAVOR": "A fractured brass ring calibrated to the ley lines beneath the Shattered Realms Tree.",
     "DESCRIPTIONS": [
-      "At the start of combat, sow Vine in the Center zone for 2 turns. Gain 3 Block on your first reaction each turn."
+      "At the start of combat, raise Zone 2 to High Ground and plant Vine for 2 turns. The first elemental reaction each turn grants #b4 Block."
+    ]
+  },
+  "sr_sts:FrostplumHairpin": {
+    "NAME": "Frostplum Hairpin",
+    "FLAVOR": "Carved from silver ice petals that never melt under the winter moon.",
+    "DESCRIPTIONS": [
+      "At the start of combat, lay Frost on Zone 0 and apply #b1 Frost Mark to enemies there."
+    ]
+  },
+  "sr_sts:EmberFlint": {
+    "NAME": "Ember Flint",
+    "FLAVOR": "Still warm with volcanic slag from Sekien's scorched vanguard.",
+    "DESCRIPTIONS": [
+      "At the start of combat, ignite Flame on Zone 4. Wildfire deals #b3 additional damage."
+    ]
+  },
+  "sr_sts:BrambleSignet": {
+    "NAME": "Bramble Signet",
+    "FLAVOR": "Coiled emerald thorns etched onto a worn bronze seal.",
+    "DESCRIPTIONS": [
+      "Briar Bind deals #b4 additional damage and grants #b3 Block."
     ]
   },
   "sr_sts:CinderLens": {
     "NAME": "Cinder Lens",
-    "FLAVOR": "Every spark caught inside its glass flares like a hearthstone.",
+    "FLAVOR": "Focuses drifting sparks until dry brambles burst into roaring firestorms.",
     "DESCRIPTIONS": [
-      "Wildfire Spread and Vine Burn Detonation deal 4 additional damage."
+      "Wildfire detonations and spread deal #b5 additional damage."
     ]
   },
   "sr_sts:GlacialCore": {
     "NAME": "Glacial Core",
-    "FLAVOR": "Cold enough to silence embers, fragile enough to ring like a bell.",
+    "FLAVOR": "An octahedron of pure permafrost humming with winter stillness.",
     "DESCRIPTIONS": [
-      "Frost Freeze Shatter deals 5 additional damage."
+      "Permafrost Shatter deals #b6 additional damage and applies #b1 Weak."
     ]
   },
   "sr_sts:ShatteredSeed": {
     "NAME": "Shattered Seed",
-    "FLAVOR": "Even in barren ash, the Shattered Realms Tree remembers how to bend space.",
+    "FLAVOR": "A dormant seed of the Shattered Realms Tree pulsing with rift light.",
     "DESCRIPTIONS": [
-      "Steam Cloud grants 4 Block. Rift Wall Slam and Edge Fall deal 4 additional damage."
+      "Steam Meltdown grants #b5 Block. Wall Slam and Cliff-Drop deal #b5 additional damage."
+    ]
+  },
+  "sr_sts:StormCompass": {
+    "NAME": "Storm Compass",
+    "FLAVOR": "Its turquoise needle always points toward the next rising squall.",
+    "DESCRIPTIONS": [
+      "Electrified Mist deals #b5 additional damage and chains #b1 extra zone further."
+    ]
+  },
+  "sr_sts:ShatteredRealmsCrown": {
+    "NAME": "Shattered Realms Crown",
+    "FLAVOR": "Five elemental facets forged into a sovereign circlet under the Shattered Realms Tree.",
+    "DESCRIPTIONS": [
+      "Gain [E] at the start of each turn. Start combat with #b2 High Ground and empower ALL 6 reactions by #b+3 damage."
+    ]
+  },
+  "sr_sts:AstralCrucible": {
+    "NAME": "Astral Crucible",
+    "FLAVOR": "Alchemical vessel that transmutes colliding elements into pure starlight.",
+    "DESCRIPTIONS": [
+      "Once per turn, when you trigger #b2 distinct elemental reactions, draw #b1 card and gain [E] ."
     ]
   }
 }

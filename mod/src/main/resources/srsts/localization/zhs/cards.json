@@ -1,82 +1,146 @@
 {
-  "sr_sts:SparkStrike": {
-    "NAME": "火星打击",
-    "DESCRIPTION": "造成 !D! 点伤害。对目标槽位施加 !M! 回合烈焰。",
-    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。对目标槽位施加 !M! 回合烈焰。"
-  },
   "sr_sts:FrostWard": {
     "NAME": "寒霜守御",
-    "DESCRIPTION": "获得 !B! 点格挡。对目标槽位施加 !M! 回合寒霜。",
-    "UPGRADE_DESCRIPTION": "获得 !B! 点格挡。对目标槽位施加 !M! 回合寒霜。"
-  },
-  "sr_sts:RiftShove": {
-    "NAME": "界跃推击",
-    "DESCRIPTION": "造成 !D! 点伤害。将敌人向右推离（+1）。",
-    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。将敌人向右推离（+1）。"
-  },
-  "sr_sts:ThornSprout": {
-    "NAME": "荆棘萌发",
-    "DESCRIPTION": "获得 !B! 点格挡。在目标槽位播下 !M! 回合荆棘。",
-    "UPGRADE_DESCRIPTION": "获得 !B! 点格挡。在目标槽位播下 !M! 回合荆棘。"
-  },
-  "sr_sts:CinderSweep": {
-    "NAME": "余烬横扫",
-    "DESCRIPTION": "对所有敌人造成 !D! 点伤害。点燃全部 3 个槽位。",
-    "UPGRADE_DESCRIPTION": "对所有敌人造成 !D! 点伤害。点燃全部 3 个槽位。"
+    "DESCRIPTION": "获得 !B! 点格挡。于中央 Z2 铺设 !M! 回合 sr_sts:寒霜 并对该处敌人施加 1 层 sr_sts:霜印 。"
   },
   "sr_sts:GlacialLance": {
-    "NAME": "冰枪贯穿",
-    "DESCRIPTION": "造成 !D! 点伤害。对目标槽位施加寒霜与 1 层寒霜层数。",
-    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。对目标槽位施加寒霜与 1 层寒霜层数。"
+    "NAME": "寒锋冰锥",
+    "DESCRIPTION": "造成 !D! 点伤害。铺设 sr_sts:寒霜 并施加 !M! 层 sr_sts:霜印 （满 3 层触发 sr_sts:永冻碎裂 ）。"
   },
-  "sr_sts:StoneBulwark": {
-    "NAME": "石壁堡垒",
-    "DESCRIPTION": "获得 !B! 点格挡。在目标槽位筑起 !M! 回合石墙。",
-    "UPGRADE_DESCRIPTION": "获得 !B! 点格挡。在目标槽位筑起 !M! 回合石墙。"
+  "sr_sts:BlizzardApproaches": {
+    "NAME": "风雪欲来",
+    "DESCRIPTION": "获得 !B! 点格挡。在目标与相邻槽位铺设 sr_sts:寒霜 并施加 !M! 层 sr_sts:霜印 。"
   },
-  "sr_sts:GalePulseLeft": {
-    "NAME": "疾风脉冲",
-    "DESCRIPTION": "造成 !D! 点伤害。将敌人向左推离（-1）。",
-    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。将敌人向左推离（-1）。"
-  },
-  "sr_sts:BriarSnare": {
-    "NAME": "蔓棘束缚",
-    "DESCRIPTION": "获得 !B! 点格挡。对目标槽位施加 !M! 回合荆棘。",
-    "UPGRADE_DESCRIPTION": "获得 !B! 点格挡。对目标槽位施加 !M! 回合荆棘。"
-  },
-  "sr_sts:WildfireArc": {
-    "NAME": "野火弧光",
-    "DESCRIPTION": "对所有敌人造成 !D! 点伤害。在所有槽位触发野火蔓延。",
-    "UPGRADE_DESCRIPTION": "对所有敌人造成 !D! 点伤害。在所有槽位触发野火蔓延。"
-  },
-  "sr_sts:MistVeil": {
-    "NAME": "蒸汽帷幕",
-    "DESCRIPTION": "获得 !B! 点格挡。碰撞烈焰与寒霜生成蒸汽云。",
-    "UPGRADE_DESCRIPTION": "获得 !B! 点格挡。碰撞烈焰与寒霜生成蒸汽云。"
-  },
-  "sr_sts:RiftRam": {
-    "NAME": "界跃冲撞",
-    "DESCRIPTION": "造成 !D! 点伤害。在右侧筑起石墙并将敌人撞向石墙。",
-    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。在右侧筑起石墙并将敌人撞向石墙。"
+  "sr_sts:CrystalGuard": {
+    "NAME": "冰晶守护",
+    "DESCRIPTION": "获得 !B! 点格挡。于中央 Z2 铺设 sr_sts:寒霜 ，战场每有一处 sr_sts:寒霜 额外获得 !M! 点格挡。"
   },
   "sr_sts:ShatterSpike": {
     "NAME": "碎冰尖刺",
-    "DESCRIPTION": "造成 !D! 点伤害。击碎冻结敌人造成 !M! 点额外伤害。",
-    "UPGRADE_DESCRIPTION": "造成 !D! 点伤害。击碎冻结敌人造成 !M! 点额外伤害。"
+    "DESCRIPTION": "造成 !D! 点伤害并施加 1 层 sr_sts:霜印 。若目标已达 2 层或处于冻结，立刻触发 !M! 点 sr_sts:永冻碎裂 。"
+  },
+  "sr_sts:WhiteLotusHymn": {
+    "NAME": "白莲圣咏",
+    "DESCRIPTION": "获得 !B! 点格挡。若场上存在 sr_sts:寒霜 ，回复 !M! 点生命并对所有 sr_sts:寒霜 槽位敌人施加 1 层 sr_sts:霜印 。"
+  },
+  "sr_sts:EternalFrost": {
+    "NAME": "霜华永眠",
+    "DESCRIPTION": "于全部 5 个槽位铺设 sr_sts:寒霜 。 sr_sts:永冻碎裂 伤害提高 !M! 点，每回合开始对所有敌人施加 1 层 sr_sts:霜印 。"
+  },
+  "sr_sts:SparkStrike": {
+    "NAME": "火星打击",
+    "DESCRIPTION": "造成 !D! 点伤害。铺设 !M! 回合 sr_sts:烈焰 ，于荆棘或烈焰槽位引燃 sr_sts:野火 。"
+  },
+  "sr_sts:CinderSweep": {
+    "NAME": "余烬横扫",
+    "DESCRIPTION": "对目标与相邻槽位造成 !D! 点伤害并铺设 !M! 回合 sr_sts:烈焰 。"
+  },
+  "sr_sts:BlazingStarlance": {
+    "NAME": "炎星贯枪",
+    "DESCRIPTION": "造成 !D! 点伤害。将目标槽位与右侧相邻槽位点燃为 !M! 回合 sr_sts:烈焰 。"
+  },
+  "sr_sts:EmberReclaim": {
+    "NAME": "余烬回收",
+    "DESCRIPTION": "获得 !B! 点格挡并对中央 Z2 施加 !M! 层 sr_sts:野火 灼烧。若场上存在 sr_sts:烈焰 ，获得 [E] 。"
+  },
+  "sr_sts:WildfireArc": {
+    "NAME": "野火弧光",
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害，并于全部 5 个槽位点燃 !M! 回合 sr_sts:烈焰 。"
+  },
+  "sr_sts:FlameBladeDescent": {
+    "NAME": "炎刃降临",
+    "DESCRIPTION": "造成 !D! 点伤害并获得 !M! 层 sr_sts:凤凰余烬 。若目标灼烧或位于 sr_sts:烈焰 上，向外蔓延 sr_sts:野火 。"
+  },
+  "sr_sts:PhoenixAscension": {
+    "NAME": "凤凰涅槃",
+    "DESCRIPTION": "获得 !M! 层 sr_sts:凤凰余烬 。 sr_sts:野火 伤害提高 !M! 点，每场战斗可抵挡一次致命伤害并浴火重生。"
+  },
+  "sr_sts:RiftShove": {
+    "NAME": "界跃推击",
+    "DESCRIPTION": "造成 !D! 点伤害并向右侧 sr_sts:界跃 推动敌人 !M! 格，触发 sr_sts:撞墙 或 sr_sts:荆棘束缚 。"
+  },
+  "sr_sts:GalePulseLeft": {
+    "NAME": "疾风脉冲",
+    "DESCRIPTION": "造成 !D! 点伤害并于 5 槽位战场向左侧 sr_sts:界跃 推动敌人 !M! 格。"
+  },
+  "sr_sts:VantageLeap": {
+    "NAME": "制高跃升",
+    "DESCRIPTION": "获得 !B! 点格挡。将中央 Z2 抬升为 sr_sts:高地 （攻击伤害 +25%）并维持 !M! 回合。"
+  },
+  "sr_sts:ShadowBlade": {
+    "NAME": "暗影双刃",
+    "DESCRIPTION": "造成 !D! 点伤害。持有 sr_sts:高地 优势时，伤害加成加倍为 +50%。"
+  },
+  "sr_sts:RiftRam": {
+    "NAME": "界跃冲撞",
+    "DESCRIPTION": "于目标右侧竖起 !M! 回合 sr_sts:石墙 ，造成 !D! 点伤害并向右 sr_sts:界跃 推动触发 sr_sts:撞墙 。"
+  },
+  "sr_sts:AbyssalSnipe": {
+    "NAME": "深渊狙击",
+    "DESCRIPTION": "将右侧槽位劈开为 sr_sts:深渊 （-1），造成 !D! 点伤害并向右 sr_sts:界跃 推动目标 !M! 格。"
+  },
+  "sr_sts:AllShadowsAsOne": {
+    "NAME": "万影归一",
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害，并将全部敌人向外侧 sr_sts:界跃 推动 !M! 格撞向石墙、荆棘或边界。"
+  },
+  "sr_sts:ThornSprout": {
+    "NAME": "荆棘萌发",
+    "DESCRIPTION": "获得 !B! 点格挡。铺设 !M! 回合 sr_sts:荆棘 并对目标施加 sr_sts:蔓棘缠根 。"
+  },
+  "sr_sts:BriarSnare": {
+    "NAME": "蔓棘束缚",
+    "DESCRIPTION": "获得 !B! 点格挡。铺设 !M! 回合 sr_sts:荆棘 ，施加 sr_sts:蔓棘缠根 与 1 层虚弱。"
+  },
+  "sr_sts:StoneBulwark": {
+    "NAME": "石壁堡垒",
+    "DESCRIPTION": "获得 !B! 点格挡并于目标身旁筑起 !M! 回合 sr_sts:石墙 屏障。"
+  },
+  "sr_sts:VenomPierce": {
+    "NAME": "毒荆贯穿",
+    "DESCRIPTION": "造成 !D! 点伤害；场上每有一处 sr_sts:荆棘 额外造成 !M! 点伤害，若目标带有 sr_sts:蔓棘缠根 再加 !M! 点。"
+  },
+  "sr_sts:ParasiticSpread": {
+    "NAME": "寄生蔓延",
+    "DESCRIPTION": "获得 !B! 点格挡，于目标与相邻槽位蔓延 !M! 回合 sr_sts:荆棘 。"
+  },
+  "sr_sts:ThornBulwark": {
+    "NAME": "荆甲壁垒",
+    "DESCRIPTION": "每当 sr_sts:荆棘束缚 或流血造成伤害时获得 !M! 点格挡；每回合在中央槽位滋生 sr_sts:荆棘 。"
+  },
+  "sr_sts:StarDevouringBramble": {
+    "NAME": "噬星荆棘",
+    "DESCRIPTION": "于全部空槽滋生 sr_sts:荆棘 。对所有敌人造成 !D! 点伤害（每处 sr_sts:荆棘 额外 + !M! ）并施加 sr_sts:蔓棘缠根 。"
+  },
+  "sr_sts:AshCatalyst": {
+    "NAME": "灰烬催化",
+    "DESCRIPTION": "获得 !B! 点格挡并铺设 !M! 回合 sr_sts:灰烬 ；遇蒸气或寒霜立刻引爆 sr_sts:带电迷雾 。"
+  },
+  "sr_sts:StormConduit": {
+    "NAME": "雷暴导管",
+    "DESCRIPTION": "造成 !D! 点伤害并于槽位充能 !M! 回合 sr_sts:雷暴 ，串联引爆 sr_sts:带电迷雾 。"
+  },
+  "sr_sts:MistVeil": {
+    "NAME": "蒸气帷幕",
+    "DESCRIPTION": "获得 !B! 点格挡。于中央 Z2 令 sr_sts:烈焰 与 sr_sts:寒霜 碰撞，稳定触发 !M! 回合 sr_sts:蒸气熔解 。"
+  },
+  "sr_sts:CinderMistAlchemy": {
+    "NAME": "烬雾炼成",
+    "DESCRIPTION": "获得 !B! 点格挡。于 Z1 至 Z3 展开 !M! 回合蒸气帷幕并投入 sr_sts:灰烬 引爆 sr_sts:带电迷雾 。"
+  },
+  "sr_sts:TempestArc": {
+    "NAME": "风暴电弧",
+    "DESCRIPTION": "对所有敌人造成 !D! 点伤害，并以 !M! 回合 sr_sts:雷暴 贯穿全场相连的蒸气与寒霜槽位。"
   },
   "sr_sts:SolarCataclysm": {
     "NAME": "日冕灾变",
-    "DESCRIPTION": "对所有敌人造成 !D! 点伤害。在所有槽位播下荆棘并以烈焰引爆。",
-    "UPGRADE_DESCRIPTION": "对所有敌人造成 !D! 点伤害。在所有槽位播下荆棘并以烈焰引爆。"
-  },
-  "sr_sts:PermafrostCore": {
-    "NAME": "永冻核心",
-    "DESCRIPTION": "寒霜碎裂伤害永久提高 !M! 点。对全部 3 个槽位施加寒霜。",
-    "UPGRADE_DESCRIPTION": "寒霜碎裂伤害永久提高 !M! 点。对全部 3 个槽位施加寒霜。"
+    "DESCRIPTION": "于全部 5 个槽位先播下 sr_sts:荆棘 再降下 !M! 回合 sr_sts:烈焰 ，造成 !D! 点伤害并引发连环 sr_sts:野火 。"
   },
   "sr_sts:ShatteredConvergence": {
     "NAME": "碎界汇流",
-    "DESCRIPTION": "获得 !B! 点格挡。右侧筑墙、中央点燃并将所有敌人向右推离。",
-    "UPGRADE_DESCRIPTION": "获得 !B! 点格挡。右侧筑墙、中央点燃并将所有敌人向右推离。"
+    "DESCRIPTION": "获得 !B! 点格挡。于 Z4 筑起 sr_sts:石墙 、Z0 铺设 sr_sts:寒霜 、Z2 点燃 !M! 回合 sr_sts:烈焰 ，并将所有敌人向右 sr_sts:界跃 推动。"
+  },
+  "sr_sts:WorldTreeSanctuary": {
+    "NAME": "碎界树圣域",
+    "DESCRIPTION": "引导碎界树之力：获得 sr_sts:高地 ，此后每触发任意元素反应皆获得 !M! 点格挡并使反应伤害 + !M! 。"
   }
 }

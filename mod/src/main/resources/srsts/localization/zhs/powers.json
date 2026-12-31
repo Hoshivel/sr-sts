@@ -1,32 +1,58 @@
 {
-  "sr_sts:Flame": {
-    "NAME": "烈焰",
+  "sr_sts:FrostMark": {
+    "NAME": "霜印",
     "DESCRIPTIONS": [
-      "元素地形。重复施加烈焰会触发野火蔓延，与荆棘或寒霜碰撞会引发反应。"
+      "累积至 #b3 层时冻结目标并触发 #y永冻碎裂 爆发伤害。目前 #b",
+      " 层。"
     ]
   },
-  "sr_sts:Frost": {
-    "NAME": "寒霜",
+  "sr_sts:Wildfire": {
+    "NAME": "野火",
     "DESCRIPTIONS": [
-      "元素地形。叠加寒霜层数；达 2 层冻结敌人，再次命中触发寒霜碎裂。"
+      "每回合受到 #b3 点灼烧伤害，受烈焰冲击时向相邻槽位蔓延。剩余 #b",
+      " 层。"
     ]
   },
-  "sr_sts:Wall": {
-    "NAME": "石墙",
+  "sr_sts:BriarRoot": {
+    "NAME": "蔓棘缠根",
     "DESCRIPTIONS": [
-      "结构障碍。敌人被推向石墙时触发界跃撞墙并获得易伤。"
+      "受荆棘缠绕，每回合承受流血伤害并强化毒荆贯穿。剩余 #b",
+      " 回合。"
     ]
   },
-  "sr_sts:Vine": {
-    "NAME": "荆棘",
+  "sr_sts:HighGround": {
+    "NAME": "高地优势",
     "DESCRIPTIONS": [
-      "生长地形。回合结束时造成伤害，遭遇烈焰时会引爆荆棘燃爆。"
+      "居高临下使攻击伤害提高 #b25% （暗影双刃加倍为 +50%）。剩余 #b",
+      " 回合。"
     ]
   },
-  "sr_sts:SteamCloud": {
-    "NAME": "蒸汽云",
+  "sr_sts:PhoenixEmber": {
+    "NAME": "凤凰余烬",
     "DESCRIPTIONS": [
-      "烈焰与寒霜碰撞生成。清除双方地形并对该槽位敌人施加虚弱。"
+      "每次触发野火时获得 #b3 点格挡并强化野火伤害；每战可抵挡一次致死伤害并浴火重生。目前 #b",
+      " 层。"
+    ]
+  },
+  "sr_sts:EternalFrost": {
+    "NAME": "霜华永眠",
+    "DESCRIPTIONS": [
+      "每回合开始时，于所有敌人所在槽位铺设寒霜并施加 #b",
+      " 层霜印。"
+    ]
+  },
+  "sr_sts:ThornBulwark": {
+    "NAME": "荆甲壁垒",
+    "DESCRIPTIONS": [
+      "每当荆棘束缚或流血造成伤害时获得 #b",
+      " 点格挡，并于每回合在中央 Z2 滋生荆棘。"
+    ]
+  },
+  "sr_sts:ShatteredTree": {
+    "NAME": "碎界树庇佑",
+    "DESCRIPTIONS": [
+      "引导碎界树之力：每触发任意元素反应皆获得 #b+",
+      " 点伤害与格挡。"
     ]
   }
 }

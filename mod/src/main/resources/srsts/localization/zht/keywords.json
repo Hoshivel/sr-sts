@@ -1,0 +1,82 @@
+[
+  {
+    "PROPER_NAME": "烈焰",
+    "NAMES": ["烈焰"],
+    "DESCRIPTION": "元素地形。與荊棘碰撞引爆野火，與寒霜碰撞觸發蒸氣熔解。"
+  },
+  {
+    "PROPER_NAME": "寒霜",
+    "NAMES": ["寒霜"],
+    "DESCRIPTION": "元素地形。累積霜印；與烈焰碰撞產生蒸氣熔解，與雷暴或灰燼相連引爆帶電迷霧。"
+  },
+  {
+    "PROPER_NAME": "荊棘",
+    "NAMES": ["荊棘"],
+    "DESCRIPTION": "蔓生地形。敵人被界躍推入時觸發荊棘束縛，受烈焰引燃時爆燃為野火。"
+  },
+  {
+    "PROPER_NAME": "石牆",
+    "NAMES": ["石牆"],
+    "DESCRIPTION": "地形屏障。將敵人界躍推向石牆時觸發撞牆（暈眩＋易傷＋高額傷害）。"
+  },
+  {
+    "PROPER_NAME": "灰燼",
+    "NAMES": ["灰燼"],
+    "DESCRIPTION": "煉金地形。接觸蒸氣帷幕或寒霜時導通帶電迷霧連鎖電弧。"
+  },
+  {
+    "PROPER_NAME": "雷暴",
+    "NAMES": ["雷暴"],
+    "DESCRIPTION": "高能雷電地形。貫穿所有相連的蒸氣、寒霜、灰燼與雷暴槽位觸發帶電迷霧。"
+  },
+  {
+    "PROPER_NAME": "界躍",
+    "NAMES": ["界躍"],
+    "DESCRIPTION": "於 5 個戰術槽位間位移推動敵人，可觸發撞牆、荊棘束縛或深淵墜落。"
+  },
+  {
+    "PROPER_NAME": "高地",
+    "NAMES": ["高地", "high_ground"],
+    "DESCRIPTION": "高度 +1 優勢，使攻擊傷害提高 25%（暗影雙刃加倍為 +50%）。"
+  },
+  {
+    "PROPER_NAME": "深淵",
+    "NAMES": ["深淵"],
+    "DESCRIPTION": "高度 -1 斷崖地形。將敵人推入深淵造成 12 點墜淵傷害並施加 2 回合易傷。"
+  },
+  {
+    "PROPER_NAME": "野火",
+    "NAMES": ["野火"],
+    "DESCRIPTION": "烈焰＋荊棘反應：造成 10 點爆燃傷害並向相鄰槽位蔓延烈焰。"
+  },
+  {
+    "PROPER_NAME": "蒸氣熔解",
+    "NAMES": ["蒸氣熔解", "steam_meltdown"],
+    "DESCRIPTION": "烈焰＋寒霜反應：清除雙方地形、生成 2 回合蒸氣帷幕並施加 2 層易傷與 1 層虛弱。"
+  },
+  {
+    "PROPER_NAME": "永凍碎裂",
+    "NAMES": ["永凍碎裂", "霜印", "permafrost_shatter"],
+    "DESCRIPTION": "3 層寒霜反應：凍結目標並爆發 14 點碎裂傷害。"
+  },
+  {
+    "PROPER_NAME": "荊棘束縛",
+    "NAMES": ["荊棘束縛", "蔓棘纏根", "briar_bind"],
+    "DESCRIPTION": "界躍推入荊棘：截停位移、造成 8 點傷害並施加蔓棘纏根與流血。"
+  },
+  {
+    "PROPER_NAME": "撞牆",
+    "NAMES": ["撞牆", "wall_slam"],
+    "DESCRIPTION": "界躍撞向石牆或邊界：造成 10 點重擊、暈眩 1 回合併施加 2 層易傷。"
+  },
+  {
+    "PROPER_NAME": "帶電迷霧",
+    "NAMES": ["帶電迷霧", "electrified_mist"],
+    "DESCRIPTION": "雷暴／灰燼＋蒸氣／寒霜反應：沿所有相連導電槽位串聯 9 點電弧傷害。"
+  },
+  {
+    "PROPER_NAME": "鳳凰餘燼",
+    "NAMES": ["鳳凰餘燼", "phoenix_ember"],
+    "DESCRIPTION": "每次野火觸發獲得 3 點格擋；每戰可抵擋一次致死傷害並浴火重生。"
+  }
+]

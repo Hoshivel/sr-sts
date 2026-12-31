@@ -1,82 +1,146 @@
 {
-  "sr_sts:SparkStrike": {
-    "NAME": "火花ストライク",
-    "DESCRIPTION": "!D! ダメージを与える。対象ゾーンに炎を !M! ターン付与する。",
-    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。対象ゾーンに炎を !M! ターン付与する。"
-  },
   "sr_sts:FrostWard": {
     "NAME": "氷霜の守り",
-    "DESCRIPTION": "ブロック !B! を得る。対象ゾーンに氷霜を !M! ターン付与する。",
-    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。対象ゾーンに氷霜を !M! ターン付与する。"
-  },
-  "sr_sts:RiftShove": {
-    "NAME": "界躍の押し出し",
-    "DESCRIPTION": "!D! ダメージを与える。敵を右に押し出す（+1）。",
-    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。敵を右に押し出す（+1）。"
-  },
-  "sr_sts:ThornSprout": {
-    "NAME": "茨の芽吹き",
-    "DESCRIPTION": "ブロック !B! を得る。対象ゾーンに茨を !M! ターン展開する。",
-    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。対象ゾーンに茨を !M! ターン展開する。"
-  },
-  "sr_sts:CinderSweep": {
-    "NAME": "残り火の薙ぎ払い",
-    "DESCRIPTION": "敵全体に !D! ダメージを与える。全 3 ゾーンを炎で包む。",
-    "UPGRADE_DESCRIPTION": "敵全体に !D! ダメージを与える。全 3 ゾーンを炎で包む。"
+    "DESCRIPTION": "!B! ブロックを得る。中央 Z2 に !M! ターンの sr_sts:氷霜 を敷き、その敵に sr_sts:霜印 を 1 付与する。"
   },
   "sr_sts:GlacialLance": {
-    "NAME": "氷槍穿孔",
-    "DESCRIPTION": "!D! ダメージを与える。対象ゾーンに氷霜と氷霜スタック 1 を付与する。",
-    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。対象ゾーンに氷霜と氷霜スタック 1 を付与する。"
+    "NAME": "寒鋒氷槍",
+    "DESCRIPTION": "!D! ダメージを与える。 sr_sts:氷霜 を敷き、 sr_sts:霜印 を !M! 付与する（3 層で sr_sts:永凍砕裂 ）。"
   },
-  "sr_sts:StoneBulwark": {
-    "NAME": "石壁の砦",
-    "DESCRIPTION": "ブロック !B! を得る。対象ゾーンに石壁を !M! ターン築く。",
-    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。対象ゾーンに石壁を !M! ターン築く。"
+  "sr_sts:BlizzardApproaches": {
+    "NAME": "風雪来たる",
+    "DESCRIPTION": "!B! ブロックを得る。対象と隣接ゾーンに sr_sts:氷霜 を敷き、 sr_sts:霜印 を !M! 付与する。"
+  },
+  "sr_sts:CrystalGuard": {
+    "NAME": "氷晶守護",
+    "DESCRIPTION": "!B! ブロックを得る。中央 Z2 に sr_sts:氷霜 を敷き、戦場の sr_sts:氷霜 ゾーン 1 つにつき !M! 追加ブロックを得る。"
+  },
+  "sr_sts:ShatterSpike": {
+    "NAME": "砕氷の尖槍",
+    "DESCRIPTION": "!D! ダメージと sr_sts:霜印 1 を与える。対象が 2 層以上または凍結中なら即座に !M! ダメージの sr_sts:永凍砕裂 を起こす。"
+  },
+  "sr_sts:WhiteLotusHymn": {
+    "NAME": "白蓮聖詠",
+    "DESCRIPTION": "!B! ブロックを得る。戦場に sr_sts:氷霜 があるなら HP を !M! 回復し、 sr_sts:氷霜 上の敵に sr_sts:霜印 を 1 付与する。"
+  },
+  "sr_sts:EternalFrost": {
+    "NAME": "霜華永眠",
+    "DESCRIPTION": "全 5 ゾーンに sr_sts:氷霜 を敷く。 sr_sts:永凍砕裂 ダメージを !M! 増加し、毎ターン開始時に全敵へ sr_sts:霜印 1 を付与する。"
+  },
+  "sr_sts:SparkStrike": {
+    "NAME": "火花の打撃",
+    "DESCRIPTION": "!D! ダメージを与える。 !M! ターンの sr_sts:烈焔 を敷き、荊や烈焔上で sr_sts:野火 を起こす。"
+  },
+  "sr_sts:CinderSweep": {
+    "NAME": "残火の一閃",
+    "DESCRIPTION": "対象と隣接ゾーンの敵に !D! ダメージを与え、 !M! ターンの sr_sts:烈焔 を敷く。"
+  },
+  "sr_sts:BlazingStarlance": {
+    "NAME": "炎星貫槍",
+    "DESCRIPTION": "!D! ダメージを与える。対象ゾーンと右隣ゾーンに !M! ターンの sr_sts:烈焔 を点す。"
+  },
+  "sr_sts:EmberReclaim": {
+    "NAME": "余燼回収",
+    "DESCRIPTION": "!B! ブロックを得て中央 Z2 に sr_sts:野火 燃焼を !M! 付与する。戦場に sr_sts:烈焔 があれば [E] を得る。"
+  },
+  "sr_sts:WildfireArc": {
+    "NAME": "野火の弧光",
+    "DESCRIPTION": "敵全体に !D! ダメージを与え、全 5 ゾーンに !M! ターンの sr_sts:烈焔 を点す。"
+  },
+  "sr_sts:FlameBladeDescent": {
+    "NAME": "炎刃降臨",
+    "DESCRIPTION": "!D! ダメージを与え sr_sts:鳳凰余燼 を !M! 得る。対象が燃焼中または sr_sts:烈焔 上なら sr_sts:野火 を拡散する。"
+  },
+  "sr_sts:PhoenixAscension": {
+    "NAME": "鳳凰飛昇",
+    "DESCRIPTION": "sr_sts:鳳凰余燼 を !M! 得る。 sr_sts:野火 ダメージを !M! 強化し、戦闘中 1 度だけ致命傷を耐えて蘇生する。"
+  },
+  "sr_sts:RiftShove": {
+    "NAME": "界躍突き",
+    "DESCRIPTION": "!D! ダメージを与え、敵を右へ !M! ゾーン sr_sts:界躍 押し出して sr_sts:壁激突 や sr_sts:荊棘拘束 を起こす。"
   },
   "sr_sts:GalePulseLeft": {
     "NAME": "疾風パルス",
-    "DESCRIPTION": "!D! ダメージを与える。敵を左に押し出す（-1）。",
-    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。敵を左に押し出す（-1）。"
+    "DESCRIPTION": "!D! ダメージを与え、5 ゾーン戦場で敵を左へ !M! ゾーン sr_sts:界躍 押し出す。"
   },
-  "sr_sts:BriarSnare": {
-    "NAME": "茨の絡み",
-    "DESCRIPTION": "ブロック !B! を得る。対象ゾーンに茨を !M! ターン付与する。",
-    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。対象ゾーンに茨を !M! ターン付与する。"
+  "sr_sts:VantageLeap": {
+    "NAME": "制高跳躍",
+    "DESCRIPTION": "!B! ブロックを得る。中央 Z2 を sr_sts:高地 （攻撃ダメージ +25%）へ !M! ターン隆起させる。"
   },
-  "sr_sts:WildfireArc": {
-    "NAME": "野火の弧",
-    "DESCRIPTION": "敵全体に !D! ダメージを与える。全ゾーンで野火拡散を起こす。",
-    "UPGRADE_DESCRIPTION": "敵全体に !D! ダメージを与える。全ゾーンで野火拡散を起こす。"
-  },
-  "sr_sts:MistVeil": {
-    "NAME": "蒸気の帳",
-    "DESCRIPTION": "ブロック !B! を得る。炎と氷霜を衝突させて蒸気雲を発生させる。",
-    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。炎と氷霜を衝突させて蒸気雲を発生させる。"
+  "sr_sts:ShadowBlade": {
+    "NAME": "暗影双刃",
+    "DESCRIPTION": "!D! ダメージを与える。 sr_sts:高地 優位がある時、ダメージ補正が倍の +50% になる。"
   },
   "sr_sts:RiftRam": {
-    "NAME": "界躍突撃",
-    "DESCRIPTION": "!D! ダメージを与える。右側に石壁を築き、敵を叩きつける。",
-    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。右側に石壁を築き、敵を叩きつける。"
+    "NAME": "界躍衝角",
+    "DESCRIPTION": "対象の右隣に !M! ターンの sr_sts:石壁 を築き、 !D! ダメージと右方向 sr_sts:界躍 押し出しで sr_sts:壁激突 を起こす。"
   },
-  "sr_sts:ShatterSpike": {
-    "NAME": "砕氷の棘",
-    "DESCRIPTION": "!D! ダメージを与える。凍結した敵を粉砕し !M! 追加ダメージ。",
-    "UPGRADE_DESCRIPTION": "!D! ダメージを与える。凍結した敵を粉砕し !M! 追加ダメージ。"
+  "sr_sts:AbyssalSnipe": {
+    "NAME": "深淵狙撃",
+    "DESCRIPTION": "右隣ゾーンを sr_sts:深淵 （-1）へ陥没させ、 !D! ダメージと右方向 sr_sts:界躍 押し出しを !M! マス行う。"
+  },
+  "sr_sts:AllShadowsAsOne": {
+    "NAME": "万影帰一",
+    "DESCRIPTION": "敵全体に !D! ダメージを与え、全敵を外側へ !M! ゾーン sr_sts:界躍 押し出して壁・荊・境界へ叩きつける。"
+  },
+  "sr_sts:ThornSprout": {
+    "NAME": "荊の芽吹き",
+    "DESCRIPTION": "!B! ブロックを得る。 !M! ターンの sr_sts:荊棘 を敷き、対象に sr_sts:蔓根縛り を付与する。"
+  },
+  "sr_sts:BriarSnare": {
+    "NAME": "蔓棘の罠",
+    "DESCRIPTION": "!B! ブロックを得る。 !M! ターンの sr_sts:荊棘 を敷き、 sr_sts:蔓根縛り と脱力 1 を付与する。"
+  },
+  "sr_sts:StoneBulwark": {
+    "NAME": "石壁の防塁",
+    "DESCRIPTION": "!B! ブロックを得て、対象の隣ゾーンに !M! ターンの sr_sts:石壁 を築く。"
+  },
+  "sr_sts:VenomPierce": {
+    "NAME": "毒荊貫通",
+    "DESCRIPTION": "!D! ダメージを与える。 sr_sts:荊棘 ゾーン 1 つごとに + !M! 、対象が sr_sts:蔓根縛り 中ならさらに + !M! ダメージ。"
+  },
+  "sr_sts:ParasiticSpread": {
+    "NAME": "寄生蔓延",
+    "DESCRIPTION": "!B! ブロックを得て、対象と隣接ゾーンに !M! ターンの sr_sts:荊棘 を広げる。"
+  },
+  "sr_sts:ThornBulwark": {
+    "NAME": "荊甲防壁",
+    "DESCRIPTION": "sr_sts:荊棘拘束 または出血ダメージ発生ごとに !M! ブロックを得る。毎ターン中央ゾーンに sr_sts:荊棘 を生やす。"
+  },
+  "sr_sts:StarDevouringBramble": {
+    "NAME": "星喰みの荊",
+    "DESCRIPTION": "全ての空きゾーンに sr_sts:荊棘 を生やす。敵全体へ !D! ダメージ（ sr_sts:荊棘 ごとに + !M! ）と sr_sts:蔓根縛り を与える。"
+  },
+  "sr_sts:AshCatalyst": {
+    "NAME": "灰燼触媒",
+    "DESCRIPTION": "!B! ブロックを得て !M! ターンの sr_sts:灰燼 を敷く。蒸気や氷霜と触れると sr_sts:帯電霧 を連鎖起爆する。"
+  },
+  "sr_sts:StormConduit": {
+    "NAME": "雷嵐導管",
+    "DESCRIPTION": "!D! ダメージを与え、ゾーンに !M! ターンの sr_sts:雷嵐 を帯電させて sr_sts:帯電霧 を連鎖させる。"
+  },
+  "sr_sts:MistVeil": {
+    "NAME": "蒸気ヴェール",
+    "DESCRIPTION": "!B! ブロックを得る。中央 Z2 で sr_sts:烈焔 と sr_sts:氷霜 を衝突させ、確実に !M! ターンの sr_sts:蒸気融解 を起こす。"
+  },
+  "sr_sts:CinderMistAlchemy": {
+    "NAME": "燼霧錬成",
+    "DESCRIPTION": "!B! ブロックを得る。Z1〜Z3 に !M! ターンの蒸気ヴェールを広げ、 sr_sts:灰燼 を投じて sr_sts:帯電霧 を起こす。"
+  },
+  "sr_sts:TempestArc": {
+    "NAME": "嵐電弧",
+    "DESCRIPTION": "敵全体に !D! ダメージを与え、連結した蒸気・氷霜ゾーンへ !M! ターンの sr_sts:雷嵐 を放電する。"
   },
   "sr_sts:SolarCataclysm": {
-    "NAME": "日冕の大災",
-    "DESCRIPTION": "敵全体に !D! ダメージ。全ゾーンに茨を展開し炎で起爆する。",
-    "UPGRADE_DESCRIPTION": "敵全体に !D! ダメージ。全ゾーンに茨を展開し炎で起爆する。"
-  },
-  "sr_sts:PermafrostCore": {
-    "NAME": "永久凍土の核",
-    "DESCRIPTION": "氷霜粉砕ダメージを永続で +!M!。全 3 ゾーンに氷霜を付与する。",
-    "UPGRADE_DESCRIPTION": "氷霜粉砕ダメージを永続で +!M!。全 3 ゾーンに氷霜を付与する。"
+    "NAME": "日冕災変",
+    "DESCRIPTION": "全 5 ゾーンに sr_sts:荊棘 を播いた後 !M! ターンの sr_sts:烈焔 を放ち、 !D! ダメージと連鎖 sr_sts:野火 を起こす。"
   },
   "sr_sts:ShatteredConvergence": {
     "NAME": "砕界収束",
-    "DESCRIPTION": "ブロック !B! を得る。右端に石壁、中央に炎を展開し全敵を右に押す。",
-    "UPGRADE_DESCRIPTION": "ブロック !B! を得る。右端に石壁、中央に炎を展開し全敵を右に押す。"
+    "DESCRIPTION": "!B! ブロックを得る。Z4 に sr_sts:石壁 、Z0 に sr_sts:氷霜 、Z2 に !M! ターンの sr_sts:烈焔 を展開し全敵を右へ sr_sts:界躍 押し出す。"
+  },
+  "sr_sts:WorldTreeSanctuary": {
+    "NAME": "碎界樹の聖域",
+    "DESCRIPTION": "碎界樹の力を導く： sr_sts:高地 を得て、以後あらゆる元素反応ごとに !M! ブロックと反応ダメージ + !M! を得る。"
   }
 }

@@ -1,0 +1,82 @@
+[
+  {
+    "PROPER_NAME": "烈焔",
+    "NAMES": ["烈焔"],
+    "DESCRIPTION": "元素地形。荊棘と衝突して野火を、氷霜と衝突して蒸気融解を起こす。"
+  },
+  {
+    "PROPER_NAME": "氷霜",
+    "NAMES": ["氷霜"],
+    "DESCRIPTION": "元素地形。霜印を蓄積し、烈焔で蒸気融解、雷嵐や灰燼で帯電霧を起こす。"
+  },
+  {
+    "PROPER_NAME": "荊棘",
+    "NAMES": ["荊棘"],
+    "DESCRIPTION": "棘の地形。界躍で押し込むと荊棘拘束、烈焔を当てると野火爆燃が発動する。"
+  },
+  {
+    "PROPER_NAME": "石壁",
+    "NAMES": ["石壁"],
+    "DESCRIPTION": "障壁地形。敵を界躍でぶつけると壁激突（スタン＋脆弱＋大ダメージ）が発動する。"
+  },
+  {
+    "PROPER_NAME": "灰燼",
+    "NAMES": ["灰燼"],
+    "DESCRIPTION": "錬金地形。蒸気ヴェールや氷霜と出会うと帯電霧の電弧を連鎖させる。"
+  },
+  {
+    "PROPER_NAME": "雷嵐",
+    "NAMES": ["雷嵐"],
+    "DESCRIPTION": "帯電地形。連結した全ての蒸気・氷霜・灰燼・雷嵐ゾーンへ帯電霧を放電する。"
+  },
+  {
+    "PROPER_NAME": "界躍",
+    "NAMES": ["界躍"],
+    "DESCRIPTION": "5 ゾーン戦場で敵を押し出し、壁激突・荊棘拘束・深淵落下を誘発する。"
+  },
+  {
+    "PROPER_NAME": "高地",
+    "NAMES": ["高地", "high_ground"],
+    "DESCRIPTION": "高度 +1 の優位。攻撃ダメージ +25%（暗影双刃は +50%）。"
+  },
+  {
+    "PROPER_NAME": "深淵",
+    "NAMES": ["深淵"],
+    "DESCRIPTION": "高度 -1 の断崖地形。敵を突き落とすと 12 ダメージと脆弱 2 を与える。"
+  },
+  {
+    "PROPER_NAME": "野火",
+    "NAMES": ["野火"],
+    "DESCRIPTION": "烈焔＋荊棘反応：10 の爆燃ダメージを与え、隣接ゾーンへ烈焔を拡散する。"
+  },
+  {
+    "PROPER_NAME": "蒸気融解",
+    "NAMES": ["蒸気融解", "steam_meltdown"],
+    "DESCRIPTION": "烈焔＋氷霜反応：両地形を消し 2 ターンの蒸気ヴェールを生成、脆弱 2 と脱力 1 を付与する。"
+  },
+  {
+    "PROPER_NAME": "永凍砕裂",
+    "NAMES": ["永凍砕裂", "霜印", "permafrost_shatter"],
+    "DESCRIPTION": "氷霜 3 層反応：対象を凍結させ 14 の砕裂バーストダメージを与える。"
+  },
+  {
+    "PROPER_NAME": "荊棘拘束",
+    "NAMES": ["荊棘拘束", "蔓根縛り", "briar_bind"],
+    "DESCRIPTION": "界躍で荊棘へ押し込む反応：移動を止め 8 ダメージと蔓根縛り・出血を付与する。"
+  },
+  {
+    "PROPER_NAME": "壁激突",
+    "NAMES": ["壁激突", "wall_slam"],
+    "DESCRIPTION": "界躍で石壁や境界へ叩きつける反応：10 ダメージ、1 ターンスタン、脆弱 2 を与える。"
+  },
+  {
+    "PROPER_NAME": "帯電霧",
+    "NAMES": ["帯電霧", "electrified_mist"],
+    "DESCRIPTION": "雷嵐／灰燼＋蒸気／氷霜反応：連結した全導電ゾーンへ 9 の連鎖電撃を放つ。"
+  },
+  {
+    "PROPER_NAME": "鳳凰余燼",
+    "NAMES": ["鳳凰余燼", "phoenix_ember"],
+    "DESCRIPTION": "野火ごとに 3 ブロックを得て、戦闘中 1 度だけ致命傷から炎の蘇生を果たす。"
+  }
+]

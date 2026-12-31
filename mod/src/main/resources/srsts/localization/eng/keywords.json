@@ -1,0 +1,82 @@
+[
+  {
+    "PROPER_NAME": "Flame",
+    "NAMES": ["flame"],
+    "DESCRIPTION": "Elemental terrain. Collides with Vine to trigger Wildfire, or with Frost to trigger Steam Meltdown."
+  },
+  {
+    "PROPER_NAME": "Frost",
+    "NAMES": ["frost"],
+    "DESCRIPTION": "Elemental terrain. Applies Frost Mark; collides with Flame for Steam Meltdown or Storm/Ash for Electrified Mist."
+  },
+  {
+    "PROPER_NAME": "Vine",
+    "NAMES": ["vine"],
+    "DESCRIPTION": "Thorny terrain. Triggers Briar Bind when enemies are Rift-pushed in, or detonates into Wildfire when struck by Flame."
+  },
+  {
+    "PROPER_NAME": "Wall",
+    "NAMES": ["wall"],
+    "DESCRIPTION": "Structural stone barrier. Rift-pushing an enemy into a Wall triggers Wall Slam (Stun + Vulnerable + heavy damage)."
+  },
+  {
+    "PROPER_NAME": "Ash",
+    "NAMES": ["ash"],
+    "DESCRIPTION": "Volatile alchemical terrain. Conducts Electrified Mist chain lightning when meeting Steam Veil or Frost."
+  },
+  {
+    "PROPER_NAME": "Storm",
+    "NAMES": ["storm"],
+    "DESCRIPTION": "Charged tempest terrain. Arcs Electrified Mist across all connected Steam, Frost, Ash, and Storm zones."
+  },
+  {
+    "PROPER_NAME": "Rift",
+    "NAMES": ["rift"],
+    "DESCRIPTION": "Directional displacement along the 5 tactical zones, triggering Wall Slam, Briar Bind, or Chasm Cliff-Drop."
+  },
+  {
+    "PROPER_NAME": "High Ground",
+    "NAMES": ["high_ground", "high ground"],
+    "DESCRIPTION": "Elevation +1 advantage granting +25% attack damage (+50% for Shadow Blade)."
+  },
+  {
+    "PROPER_NAME": "Chasm",
+    "NAMES": ["chasm"],
+    "DESCRIPTION": "Elevation -1 cliff hazard. Rift-pushing an enemy into a Chasm inflicts 12 Cliff-Drop damage and 2 Vulnerable."
+  },
+  {
+    "PROPER_NAME": "Wildfire",
+    "NAMES": ["wildfire"],
+    "DESCRIPTION": "Flame + Vine reaction: deals 10 detonation damage and spreads burning flames to adjacent zones."
+  },
+  {
+    "PROPER_NAME": "Steam Meltdown",
+    "NAMES": ["steam_meltdown", "steam meltdown"],
+    "DESCRIPTION": "Flame + Frost reaction: clears both terrains, creates a 2-turn Steam Veil, and inflicts 2 Vulnerable and 1 Weak."
+  },
+  {
+    "PROPER_NAME": "Permafrost Shatter",
+    "NAMES": ["permafrost_shatter", "permafrost shatter", "frost_mark"],
+    "DESCRIPTION": "3-stack Frost reaction: Freezes the target and erupts for 14 burst damage."
+  },
+  {
+    "PROPER_NAME": "Briar Bind",
+    "NAMES": ["briar_bind", "briar bind", "briar_root"],
+    "DESCRIPTION": "Rift push into Vine: halts movement, deals 8 damage, and inflicts Briar Root and Bleed."
+  },
+  {
+    "PROPER_NAME": "Wall Slam",
+    "NAMES": ["wall_slam", "wall slam"],
+    "DESCRIPTION": "Rift push into Wall or Edge: deals 10 heavy damage, Stuns for 1 turn, and inflicts 2 Vulnerable."
+  },
+  {
+    "PROPER_NAME": "Electrified Mist",
+    "NAMES": ["electrified_mist", "electrified mist"],
+    "DESCRIPTION": "Storm/Ash + Steam/Frost reaction: arcs 9 lightning damage across every connected conductive zone."
+  },
+  {
+    "PROPER_NAME": "Phoenix Ember",
+    "NAMES": ["phoenix_ember", "phoenix ember"],
+    "DESCRIPTION": "Grants 3 Block on Wildfire triggers and once per combat revives the player from a lethal blow."
+  }
+]
