@@ -1,0 +1,23 @@
+{
+  "sr_sts:FrostbiteDraught": {
+    "NAME": "霜蝕の霊薬",
+    "DESCRIPTIONS": [
+      "対象のゾーンに氷霜を敷き霜印を #b",
+      " 層付与し、即座に永凍砕裂を起こす。"
+    ]
+  },
+  "sr_sts:WildfireFlask": {
+    "NAME": "野火フラスコ",
+    "DESCRIPTIONS": [
+      "Z1〜Z3 に荊棘を播いて #b",
+      " ターンの烈焔を放ち、連鎖野火を起こす。"
+    ]
+  },
+  "sr_sts:RiftShiftTonic": {
+    "NAME": "界躍移位トニック",
+    "DESCRIPTIONS": [
+      "対象の右に石壁を築き、右へ #b",
+      " ゾーン界躍押し出して壁激突・深淵落下を起こす。"
+    ]
+  }
+}

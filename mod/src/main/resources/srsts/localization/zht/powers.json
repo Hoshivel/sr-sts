@@ -1,32 +1,58 @@
 {
-  "sr_sts:Flame": {
-    "NAME": "烈焰",
+  "sr_sts:FrostMark": {
+    "NAME": "霜印",
     "DESCRIPTIONS": [
-      "元素地形。重複施加烈焰會觸發野火蔓延，與荊棘或寒霜碰撞會引發反應。"
+      "累積至 #b3 層時凍結目標並觸發 #y永凍碎裂 爆發傷害。目前 #b",
+      " 層。"
     ]
   },
-  "sr_sts:Frost": {
-    "NAME": "寒霜",
+  "sr_sts:Wildfire": {
+    "NAME": "野火",
     "DESCRIPTIONS": [
-      "元素地形。疊加寒霜層數；達 2 層凍結敵人，再次命中觸發寒霜碎裂。"
+      "每回合受到 #b3 點灼燒傷害，受烈焰衝擊時向相鄰槽位蔓延。剩餘 #b",
+      " 層。"
     ]
   },
-  "sr_sts:Wall": {
-    "NAME": "石牆",
+  "sr_sts:BriarRoot": {
+    "NAME": "蔓棘纏根",
     "DESCRIPTIONS": [
-      "結構障礙。敵人被推向石牆時觸發界躍撞牆並獲得易傷。"
+      "受荊棘纏繞，每回合承受流血傷害並強化毒荊貫穿。剩餘 #b",
+      " 回合。"
     ]
   },
-  "sr_sts:Vine": {
-    "NAME": "荊棘",
+  "sr_sts:HighGround": {
+    "NAME": "高地優勢",
     "DESCRIPTIONS": [
-      "生長地形。回合結束時造成傷害，遭遇烈焰時會引爆荊棘燃爆。"
+      "居高臨下使攻擊傷害提高 #b25% （暗影雙刃加倍為 +50%）。剩餘 #b",
+      " 回合。"
     ]
   },
-  "sr_sts:SteamCloud": {
-    "NAME": "蒸氣雲",
+  "sr_sts:PhoenixEmber": {
+    "NAME": "鳳凰餘燼",
     "DESCRIPTIONS": [
-      "烈焰與寒霜碰撞生成。清除雙方地形並對該槽位敵人施加虛弱。"
+      "每次觸發野火時獲得 #b3 點格擋並強化野火傷害；每戰可抵擋一次致死傷害並浴火重生。目前 #b",
+      " 層。"
+    ]
+  },
+  "sr_sts:EternalFrost": {
+    "NAME": "霜華永眠",
+    "DESCRIPTIONS": [
+      "每回合開始時，於所有敵人所在槽位鋪設寒霜並施加 #b",
+      " 層霜印。"
+    ]
+  },
+  "sr_sts:ThornBulwark": {
+    "NAME": "荊甲壁壘",
+    "DESCRIPTIONS": [
+      "每當荊棘束縛或流血造成傷害時獲得 #b",
+      " 點格擋，並於每回合在中央 Z2 滋生荊棘。"
+    ]
+  },
+  "sr_sts:ShatteredTree": {
+    "NAME": "碎界樹庇佑",
+    "DESCRIPTIONS": [
+      "引導碎界樹之力：每觸發任意元素反應皆獲得 #b+",
+      " 點傷害與格擋。"
     ]
   }
 }

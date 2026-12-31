@@ -1,0 +1,23 @@
+{
+  "sr_sts:FrostbiteDraught": {
+    "NAME": "Frostbite Draught",
+    "DESCRIPTIONS": [
+      "Lay Frost on the target's zone and apply #b",
+      " Frost Mark, immediately triggering Permafrost Shatter."
+    ]
+  },
+  "sr_sts:WildfireFlask": {
+    "NAME": "Wildfire Flask",
+    "DESCRIPTIONS": [
+      "Seed Vine then ignite Flame across Zones 1-3 for #b",
+      " turns, triggering cascading Wildfire detonations."
+    ]
+  },
+  "sr_sts:RiftShiftTonic": {
+    "NAME": "Rift Shift Tonic",
+    "DESCRIPTIONS": [
+      "Erect a Wall ahead of the target and Rift-push them #b",
+      " zone(s) right for heavy Wall Slam or Cliff-Drop damage."
+    ]
+  }
+}

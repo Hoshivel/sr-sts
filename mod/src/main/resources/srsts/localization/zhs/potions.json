@@ -1,0 +1,23 @@
+{
+  "sr_sts:FrostbiteDraught": {
+    "NAME": "霜蚀药剂",
+    "DESCRIPTIONS": [
+      "于目标槽位铺设寒霜并直接施加 #b",
+      " 层霜印，立刻触发永冻碎裂。"
+    ]
+  },
+  "sr_sts:WildfireFlask": {
+    "NAME": "野火烧瓶",
+    "DESCRIPTIONS": [
+      "于 Z1 至 Z3 播下荆棘并点燃 #b",
+      " 回合烈焰，引爆连环野火反应。"
+    ]
+  },
+  "sr_sts:RiftShiftTonic": {
+    "NAME": "界跃移位药水",
+    "DESCRIPTIONS": [
+      "于目标右侧竖起石墙并向右界跃推动 #b",
+      " 格，触发高额撞墙或坠渊伤害。"
+    ]
+  }
+}

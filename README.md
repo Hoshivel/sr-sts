@@ -1,106 +1,111 @@
-# Shattered Realms: Terrain Weaver (`sr-sts`)
+# Shattered Realms: Terrain Weaver (`sr-sts` v1.0.0)
 
-[✦ 碎界官網](https://sr.hoshivel.com/?utm_source=sr_sts&utm_medium=readme) · [▶ 網頁免登入試玩](https://demo.sr.hoshivel.com/?utm_source=sr_sts&utm_medium=readme) · [Minecraft (sr-mc)](https://github.com/Hoshivel/sr-mc) · [2D 微縮版 (sr-mini)](https://github.com/Hoshivel/sr-mini) · [互動桌布 (sr-wallpaper)](https://github.com/Hoshivel/sr-wallpaper)
+[✦ 碎界官網](https://sr.hoshivel.com/?utm_source=sr_sts&utm_medium=readme) · [▶ 網頁免登入試玩](https://demo.sr.hoshivel.com/?utm_source=sr_sts&utm_medium=readme) · [Hoshivel](https://hoshivel.com/?utm_source=sr_sts&utm_medium=readme) · [問題回報](https://github.com/Hoshivel/sr-sts/issues)
 
-《碎界》（Shattered Realms）衍生的 **Slay the Spire** Java 8 / **ModTheSpire + BaseMod** 模組 **「碎界織地者：地形槽位與元素連鎖」**（`sr_sts` v0.1.0）。將《碎界》的核心地形戰術濃縮為戰鬥上方的 **3 槽位元素地形帶**、**6 大元素／位移連鎖反應**、**16 張無色織地卡牌** 與 **4 件主題遺物**，並提供完整 `eng` / `zhs` / `zht` / `jpn` 四語支援。
+《碎界》（Shattered Realms）衍生的 **Slay the Spire** Java 8 / **ModTheSpire + BaseMod** 模組 **「碎界織地者：地形槽位與元素連鎖」**（`sr_sts` **v1.0.0**）。在 **碎界樹**（Shattered Realms Tree）的靈脈之上，將《碎界》的地形連鎖戰術化為戰鬥上方的 **5 槽位立體元素戰場（含高地 `+1`／深淵 `-1` 高低差）**、**即時懸停連鎖預覽 HUD**、**6 大元素與位移連鎖反應**、橫跨 **5 位《碎界》英雄流派的 36 張無色織地卡牌**、**10 件機制遺物**、**3 瓶元素藥水**、**8 種自訂能力** 與 **8 關可解戰術試煉（`24/24★` 全排列 DFS 驗證）**，並提供完整 `eng` / `zhs` / `zht` / `jpn` 四語支援與 85 張決定性手繪風格像素美術。
 
-> **English Summary:** *Shattered Realms: Terrain Weaver (`sr-sts` v0.1.0)* is a Java 8 ModTheSpire + BaseMod mod for *Slay the Spire* featuring a deterministic 3-zone elemental terrain strip (`core/`), 6 elemental/positional reactions, 16 cards, 4 relics, deterministic procedural PNG art, and full 4-locale parity (`eng`/`zhs`/`zht`/`jpn`). Copyrighted game JARs (`desktop-1.0.jar`, `ModTheSpire.jar`, `BaseMod.jar`) are never bundled in this public Apache-2.0 repository.
+> **English Summary:** *Shattered Realms: Terrain Weaver (`sr-sts` v1.0.0)* is a Java 8 ModTheSpire + BaseMod mod for *Slay the Spire* featuring a deterministic 5-zone interactive elemental terrain battlefield with elevation (`+1` High Ground / `0` Low / `-1` Chasm), live hover chain-reaction preview HUD, 6 canonical reactions, 36 cards across all 5 *Shattered Realms* hero archetypes, 10 relics, 3 elemental potions, 8 custom powers, 8 exhaustive-DFS-verified Tactical Trials (`24/24★`), 85 deterministic painterly pixel-art PNGs, and exact 4-locale parity (`eng`/`zhs`/`zht`/`jpn`) under the **Shattered Realms Tree**. Copyrighted game JARs (`desktop-1.0.jar`, `ModTheSpire.jar`, `BaseMod.jar`) are never bundled in this public Apache-2.0 repository.
 
 ---
 
-## 核心機制：3 槽位元素地形帶與 6 大反應
+## 核心機制：5 槽位立體地形戰場與 6 大反應
 
-戰場分為 **左翼（Zone 0）**、**中央（Zone 1）**、**右翼（Zone 2）** 三個槽位，可容納 `FLAME`（烈焰）、`FROST`（寒霜）、`WALL`（石牆）、`VINE`（荊棘）與覆蓋狀態 `STEAM_CLOUD`（蒸氣雲）。
+戰場分為 **Z0 遠左**、**Z1 左翼**、**Z2 中央**、**Z3 右翼**、**Z4 遠右** 五個戰術槽位，每格具備地形高低差（`+1` **高地** 攻擊傷害 `+25%`，`0` 平地，`-1` **深淵** 推入觸發 `12` 點墜淵傷害與 `2` 層易傷）與元素地形（`FLAME` 烈焰、`FROST` 寒霜、`VINE` 荊棘、`WALL` 石牆、`ASH` 灰燼、`STORM` 雷暴，外加覆蓋層 `STEAM` 蒸氣帷幕）。獨行頭目與菁英預設生成於中央 `Z2`，杜絕首回合墜崖逃課。
 
-| 反應 ID | 中文名稱 | 觸發條件 | 效果摘要 |
+懸停任意織地卡牌時，戰鬥上方的 `TerrainHudWidget` 會即時呼叫 `TerrainBattlefield.previewCardPlay(...)` 繪製連鎖弧線、受影響槽位高亮、預計傷害／格擋增減與斬殺提示。
+
+| 反應 ID | 繁中名稱（與 `zht/ui.json` 一致） | 觸發條件 | 效果摘要 |
 | --- | --- | --- | --- |
-| `WILDFIRE_SPREAD` | 野火蔓延 | 對已有 `FLAME` 的槽位再次施加烈焰（或燃爆波及相鄰格） | 蔓延至相鄰空槽或荊棘槽並造成 `4` 點擴散傷害（受 `餘燼透鏡` 加成） |
-| `VINE_BURN_DETONATION` | 荊棘燃爆 | 對 `VINE` 槽位或帶荊棘狀態敵人施加烈焰 | 清除荊棘、造成 `10` 點爆燃傷害並嘗試向相鄰槽位蔓延野火 |
-| `FROST_FREEZE_SHATTER` | 寒霜碎裂 | 寒霜層數達 `2` 層凍結敵人後再次施加寒霜／碎冰 | 重置寒霜並造成 `8` 點額外碎裂傷害（受 `寒冰核心`／`永凍核心` 加成） |
-| `STEAM_CLOUD` | 蒸氣雲 | `FLAME` 與 `FROST` 在同一槽位碰撞（雙向皆可） | 清除雙方地形、生成 `2` 回合蒸氣雲並對槽位敵人施加 `2` 回合虛弱 |
-| `RIFT_WALL_SLAM` | 界躍撞牆 | 將敵人推向設有 `WALL` 的相鄰槽位 | 留在原槽位、造成 `6` 點撞牆傷害並施加 `2` 回合易傷 |
-| `RIFT_EDGE_FALL` | 界躍墜界 | 將敵人向左推出 Zone `0` 或向右推出 Zone `2` | 鉗制於邊界槽位並造成 `6` 點墜界傷害（受 `碎界之種` 加成） |
+| `WILDFIRE` | 野火 | `FLAME` 擊中 `VINE` 槽或已有 `FLAME` 槽 | `10` 點爆燃並向相鄰格蔓延 `5` 點野火傷害與燃燒層數（受 `餘燼火石`／`餘燼透鏡` 加成） |
+| `STEAM_MELTDOWN` | 蒸氣熔解 | `FLAME` 與 `FROST` 在同槽碰撞（雙向皆可） | 清除雙方地形，生成 `2` 回合蒸氣帷幕並施加 `2` 易傷與 `1` 虛弱（受 `碎界之種` 加成） |
+| `PERMAFROST_SHATTER` | 永凍碎裂 | 敵人累積 `3` 層 `霜印`（或以 `碎冰尖刺` 提前引爆） | 凍結跳過敵人本回合行動（`STUN` 意圖）並爆裂造成 `14` 點重創傷害（受 `寒冰核心`／`霜華永眠` 加成） |
+| `BRIAR_BIND` | 荊棘束縛 | `界躍` 將敵人推入 `VINE` 槽 | 截停位移、造成 `8` 點傷害並施加 `蔓棘纏根` 與流血（受 `荊棘印戒`／`荊甲壁壘` 加成） |
+| `WALL_SLAM` | 撞牆 | `界躍` 將敵人推向 `WALL` 槽或戰場邊界 | 造成 `10` 點重擊、暈眩跳過本回合行動（`STUN` 意圖）並施加 `2` 層易傷（受 `碎界之種` 加成） |
+| `ELECTRIFIED_MIST` | 帶電迷霧 | `STORM` 或 `ASH` 觸及 `STEAM` 或 `FROST` | 沿所有相連導電槽位串聯電弧造成 `9` 點雷電傷害（受 `風暴羅盤` 延伸射程與增傷） |
 
 ---
 
-## 16 張卡牌一覽
+## 五大英雄流派 36 張卡牌一覽
 
-| 卡牌 ID | 英文名稱 | 繁中名稱 | 稀有度 | 類型 | 目標 | 費用（升級） | 傷害（升級） | 格擋（升級） | 魔法（升級） | 地形／推離 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `sr_sts:SparkStrike` | Spark Strike | 火星打擊 | BASIC | ATTACK | ENEMY | 1 (1) | 6 (9) | — | 2 (3) | `FLAME` |
-| `sr_sts:FrostWard` | Frost Ward | 寒霜守禦 | BASIC | SKILL | SELF | 1 (1) | — | 5 (8) | 2 (3) | `FROST` |
-| `sr_sts:RiftShove` | Rift Shove | 界躍推擊 | BASIC | ATTACK | ENEMY | 1 (1) | 4 (7) | — | 1 (2) | Push `+1` |
-| `sr_sts:ThornSprout` | Thorn Sprout | 荊棘萌發 | BASIC | SKILL | ENEMY | 1 (1) | — | 3 (5) | 2 (3) | `VINE` |
-| `sr_sts:CinderSweep` | Cinder Sweep | 餘燼橫掃 | COMMON | ATTACK | ALL_ENEMY | 1 (1) | 5 (8) | — | 2 (3) | `FLAME` |
-| `sr_sts:GlacialLance` | Glacial Lance | 冰槍貫穿 | COMMON | ATTACK | ENEMY | 1 (1) | 7 (10) | — | 2 (3) | `FROST` |
-| `sr_sts:StoneBulwark` | Stone Bulwark | 石壁堡壘 | COMMON | SKILL | SELF | 1 (1) | — | 7 (10) | 2 (3) | `WALL` |
-| `sr_sts:GalePulseLeft` | Gale Pulse | 疾風脈衝 | COMMON | ATTACK | ENEMY | 1 (1) | 5 (8) | — | 1 (2) | Push `-1` |
-| `sr_sts:BriarSnare` | Briar Snare | 蔓棘束縛 | COMMON | SKILL | ENEMY | 1 (1) | — | 4 (6) | 2 (3) | `VINE` |
-| `sr_sts:WildfireArc` | Wildfire Arc | 野火弧光 | UNCOMMON | ATTACK | ALL_ENEMY | 2 (2) | 10 (14) | — | 2 (3) | `FLAME` |
-| `sr_sts:MistVeil` | Mist Veil | 蒸氣帷幕 | UNCOMMON | SKILL | SELF | 1 (1) | — | 8 (11) | 2 (3) | `FLAME`+`FROST` |
-| `sr_sts:RiftRam` | Rift Ram | 界躍衝撞 | UNCOMMON | ATTACK | ENEMY | 2 (1) | 9 (12) | — | 2 (3) | `WALL` + Push `+1` |
-| `sr_sts:ShatterSpike` | Shatter Spike | 碎冰尖刺 | UNCOMMON | ATTACK | ENEMY | 1 (1) | 6 (9) | — | 8 (12) | `FROST` (Shatter) |
-| `sr_sts:SolarCataclysm` | Solar Cataclysm | 日冕災變 | RARE | ATTACK | ALL_ENEMY | 2 (2) | 12 (16) | — | 3 (4) | `VINE`→`FLAME` |
-| `sr_sts:PermafrostCore` | Permafrost Core | 永凍核心 | RARE | POWER | SELF | 2 (1) | — | — | 4 (6) | `FROST` (+Shatter) |
-| `sr_sts:ShatteredConvergence` | Shattered Convergence | 碎界匯流 | RARE | SKILL | ALL_ENEMY | 3 (2) | — | 10 (14) | 2 (3) | `WALL`+`FLAME`+Push `+1` |
+所有卡牌皆以無色共享池可選接入（`ModPanel` 可切換 `enableSharedPool`、`showTerrainHud`、`enablePotions`）。為確保在原版 *Slay the Spire* 無色卡池（`srcColorlessCardPool` 僅抽取 `UNCOMMON` 與 `RARE`）中全數可取得，`AbstractSrCard` 會將基礎／普通稀有度規格映射為 `UNCOMMON` 註冊。全部 36 張卡皆具備升級 `Card+` 數值與專屬 `250×190` 手繪風格像素卡圖（名稱與 `zht/cards.json` 1:1 對齊）：
+
+- **白棠（寒霜控制與三層永凍碎裂，7 張）**：`FrostWard` 寒霜守禦、`GlacialLance` 寒鋒冰錐、`BlizzardApproaches` 風雪欲來、`CrystalGuard` 冰晶守護、`ShatterSpike` 碎冰尖刺、`WhiteLotusHymn` 白蓮聖詠、`EternalFrost` 霜華永眠
+- **赤炎（野火蔓延與鳳凰重生，7 張）**：`SparkStrike` 火星打擊、`CinderSweep` 餘燼橫掃、`BlazingStarlance` 炎星貫槍、`EmberReclaim` 餘燼回收、`WildfireArc` 野火弧光、`FlameBladeDescent` 炎刃降臨、`PhoenixAscension` 鳳凰涅槃
+- **暗影（界躍位移、深淵墜落與高地狙擊，7 張）**：`RiftShove` 界躍推擊、`GalePulseLeft` 疾風脈衝、`VantageLeap` 制高躍升、`ShadowBlade` 暗影雙刃、`RiftRam` 界躍衝撞、`AbyssalSnipe` 深淵狙擊、`AllShadowsAsOne` 萬影歸一
+- **青蘿（荊棘纏根、續航與荊甲壁壘，7 張）**：`ThornSprout` 荊棘萌發、`BriarSnare` 蔓棘束縛、`StoneBulwark` 石壁堡壘、`VenomPierce` 毒荊貫穿、`ParasiticSpread` 寄生蔓延、`ThornBulwark` 荊甲壁壘、`StarDevouringBramble` 噬星荊棘
+- **灰燼（灰燼煉金、蒸氣／雷暴催化與碎界樹匯流，8 張）**：`AshCatalyst` 灰燼催化、`StormConduit` 雷暴導管、`MistVeil` 蒸氣帷幕、`CinderMistAlchemy` 燼霧煉成、`TempestArc` 風暴電弧、`SolarCataclysm` 日冕災變、`ShatteredConvergence` 碎界匯流、`WorldTreeSanctuary` 碎界樹聖域
 
 ---
 
-## 4 件遺物一覽
+## 10 件遺物、3 瓶藥水與 8 種自訂能力
 
-| 遺物 ID | 英文名稱 | 繁中名稱 | 稀有度 | 效果 |
+### 10 件機制遺物
+> 註：`AstrolabeShard`（星盤碎片）在核心型錄歸類為起始型遺物（`STARTER`），於原版 *Slay the Spire* 共享池註冊為 `COMMON` 階級，以確保所有原版角色皆可在局內正常取得（原版 `initializeRelicList()` 會略過 `STARTER`）。
+
+| 遺物 ID | 英文名稱 | 繁中名稱（`zht/relics.json`） | 核心階級（StS 池） | 核心效果 |
 | --- | --- | --- | --- | --- |
-| `sr_sts:AstrolabeShard` | Astrolabe Shard | 星盤碎片 | COMMON | 戰鬥開始時在中央槽位播下 2 回合荊棘；每回合首次觸發反應獲得 3 點格擋 |
-| `sr_sts:CinderLens` | Cinder Lens | 餘燼透鏡 | UNCOMMON | 野火蔓延與荊棘燃爆額外造成 4 點傷害 |
-| `sr_sts:GlacialCore` | Glacial Core | 寒冰核心 | UNCOMMON | 寒霜碎裂額外造成 5 點傷害 |
-| `sr_sts:ShatteredSeed` | Shattered Seed | 碎界之種 | RARE | 蒸氣雲反應給予 4 點格擋；界躍撞牆與界躍墜界額外造成 4 點傷害 |
+| `sr_sts:AstrolabeShard` | Astrolabe Shard | 星盤碎片 | STARTER（COMMON） | 開戰抬升 `Z2` 為高地並播下 `2` 回合荊棘；每回合首個元素反應獲得 `4` 點格擋 |
+| `sr_sts:FrostplumHairpin` | Frostplum Hairpin | 霜棠玉簪 | COMMON | 開戰於 `Z0` 鋪設寒霜並施加 `1` 層霜印 |
+| `sr_sts:EmberFlint` | Ember Flint | 餘燼火石 | COMMON | 開戰於 `Z4` 點燃烈焰；野火額外造成 `3` 點傷害 |
+| `sr_sts:BrambleSignet` | Bramble Signet | 荊棘印戒 | COMMON | 荊棘束縛額外造成 `4` 點傷害並給予 `3` 點格擋 |
+| `sr_sts:CinderLens` | Cinder Lens | 餘燼透鏡 | UNCOMMON | 野火爆燃與蔓延額外造成 `5` 點傷害 |
+| `sr_sts:GlacialCore` | Glacial Core | 寒冰核心 | UNCOMMON | 永凍碎裂額外造成 `6` 點傷害並施加 `1` 層虛弱 |
+| `sr_sts:ShatteredSeed` | Shattered Seed | 碎界之種 | RARE | 蒸氣熔解給予 `5` 點格擋；撞牆與墜淵額外造成 `5` 點傷害 |
+| `sr_sts:StormCompass` | Storm Compass | 風暴羅盤 | RARE | 帶電迷霧額外造成 `5` 點傷害，且電弧串聯距離額外延伸 `1` 格 |
+| `sr_sts:ShatteredRealmsCrown` | Shattered Realms Crown | 碎界王冠 | BOSS | 每回合開始額外獲得 `[E]`、開戰獲得 `2` 回合高地、全部 6 種元素反應傷害 `+3` |
+| `sr_sts:AstralCrucible` | Astral Crucible | 星輝坩堝 | SHOP | 每回合限一次：觸發 `2` 種不同元素反應時，抽 `1` 張牌並獲得 `[E]` |
+
+### 3 瓶元素藥水與 8 種自訂能力
+- **元素藥水（`zht/potions.json`）**：`FrostbiteDraught`（霜蝕藥劑）、`WildfireFlask`（野火燒瓶）、`RiftShiftTonic`（界躍移位藥水）— 於 `receivePostInitialize()` 透過 `BaseMod.addPotion(...)` 註冊。
+- **8 種自訂能力（`zht/powers.json`）**：`FrostMarkPower`（霜印）、`WildfirePower`（野火）、`BriarRootPower`（蔓棘纏根）、`HighGroundPower`（高地優勢 `+25%`）、`PhoenixEmberPower`（鳳凰餘燼，每場戰鬥限一次致死重生）、`EternalFrostPower`（霜華永眠）、`ThornBulwarkPower`（荊甲壁壘）、`ShatteredTreePower`（碎界樹庇佑）— 全數同時載入 `84×84`（`region128`）與 `32×32`（`region48`）自繪圖示，零孤立素材。
+
+---
+
+## 8 關可解戰術試煉（`24/24★`）
+
+`core/` 內建 `TerrainTrialCatalog` 8 關戰術解謎試煉，涵蓋全部 6 大反應、高地增傷、深淵墜落與最終「碎界樹匯流」三反應連攜，並可直接於 `ModPanel` 互動切換關卡與執行即時 DFS 求解。每關均經 JUnit 4 窮舉驗證：
+
+- **8 / 8 關皆可達成滿星 `3★`（總計 `24/24★`）**
+- **0 個低於標準步數的捷徑（`subParShortcutCount == 0`）**
+- **0 個繞過指定反應機制的暴力通關（`reactionBypassWinCount == 0`）**
+- **8 / 8 關掛機直接結束回合必定戰敗（`verifyAfkLoses == true`）**
 
 ---
 
 ## 建置與驗證狀態
 
 ```sh
-# 1. 建置純 Java 8 核心並執行 JUnit 4 測試
-gradle --no-daemon -p core test build
+# 1. 生成或驗證全部 85 張決定性手繪風格 PNG 素材
+npm run gen:assets
+npm run check:assets
 
-# 2. 產生或驗證決定性 PNG 素材
-node scripts/gen-assets.mjs --check
+# 2. 建置純 Java 8 核心並執行 JUnit 4 完整測試套件（27 項測試含 8 關 24/24★ 試煉窮舉）
+npm run build:core
 
-# 3. 驗證 ModTheSpire.json、四語對齊、Java 8 位元組碼 (major 52)、公開邊界並打包 dist/
-node scripts/verify-mod.mjs
+# 3. 執行 8 階段完整性驗證並打包決定性 dist/ 產物（含 ZIP/JAR 路徑洩漏掃描）
+npm test
 (cd dist && sha256sum -c SHA256SUMS.txt)
+
+# 4. 輸出 4 張 1280×720 視覺預覽總覽圖（預設輸出至 dist/previews）
+npm run previews
 ```
 
 | 驗證項目 | 狀態 | 說明 |
 | --- | --- | --- |
-| `core/` Java 8 核心建置 | ✅ 通過 | `core/build/libs/sr-sts-core-0.1.0.jar`，全部 `.class` 經二進位驗證為 major version `52` |
-| JUnit 4 確定性測試套件 | ✅ 通過 | 涵蓋 6 大反應、邊界條件、16 張卡牌／4 件遺物、`SrLinks` 白名單與多回合重播確定性 |
-| 決定性 PNG 素材（25 張） | ✅ 通過 | 徽章（32×32）、4 遺物＋4 輪廓（128×128）、16 卡圖（250×190）位元組級可重現 |
-| 四語 JSON 結構對齊 | ✅ 通過 | `eng` / `zhs` / `zht` / `jpn` 的 `cards` / `relics` / `powers` / `ui` 鍵值與陣列長度完全一致 |
-| `mod/` 實編譯與實機啟動 | ⏳ 待本機 JAR | 公開倉庫不附帶遊戲 JAR，須由使用者備妥 `mod/lib/*.jar` 後驗證（詳見 [`docs/publishing.md`](./docs/publishing.md)） |
-
----
-
-## 碎界衍生生態導航
-
-| 倉庫 | 定位與連結 |
-| --- | --- |
-| `sr-demo` | 瀏覽器免登入試玩離線戰術 Demo（<https://demo.sr.hoshivel.com/?utm_source=sr_sts&utm_medium=readme> · <https://github.com/Hoshivel/sr-demo>） |
-| `sr-mini` | 2D 微縮版輕量戰術體驗（<https://github.com/Hoshivel/sr-mini>） |
-| `sr-wallpaper` | 碎界互動桌布專案（<https://github.com/Hoshivel/sr-wallpaper>） |
-| `sr-mc` | Minecraft Java Edition `1.7.10`／`1.12.2`／`1.16.5–26.4`（<https://github.com/Hoshivel/sr-mc>） |
-| `sr-dst` | Don't Starve Together 衍生模組（<https://github.com/Hoshivel/sr-dst>） |
-| `sr-balatro` | Balatro 衍生模組（<https://github.com/Hoshivel/sr-balatro>） |
-| `sr-mindustry` | Mindustry 衍生模組（<https://github.com/Hoshivel/sr-mindustry>） |
-| `sr-terraria` | Terraria 衍生模組（<https://github.com/Hoshivel/sr-terraria>） |
-| `sr-stardew` | Stardew Valley 衍生模組（<https://github.com/Hoshivel/sr-stardew>） |
-| `sr-sts` | Slay the Spire 衍生模組（<https://github.com/Hoshivel/sr-sts>） |
+| `core/` Java 8 核心建置 | ✅ 通過 | `core/build/libs/sr-sts-core-1.0.0.jar`，全部 `.class` 經二進位掃描為 major version `52`，且 `core/src/main` 零 `java.awt`/`javax.imageio` |
+| JUnit 4 確定性測試與 8 關試煉 | ✅ 通過 | 27 項單元與回歸測試全數通過，涵蓋 5 槽位戰場、高低差、6 大反應、即時預覽、活體數值同步、36 卡／10 遺物／3 藥水／8 能力、`SrLinks` 白名單與 8/8 試煉 `24/24★` 防逃課窮舉 |
+| 決定性手繪像素 PNG（85 張） | ✅ 通過 | 1 徽章（32×32）、36 卡圖（250×190）、10 遺物＋10 純白輪廓（128×128）、3 藥水（64×64）、16 能力圖示（84×84／32×32）、9 地形 HUD 圖示（48×48），零孤立檔案 |
+| 四語 JSON 結構與語法對齊 | ✅ 通過 | `eng` / `zhs` / `zht` / `jpn` 的 6 份檔案鍵值完全對齊、小寫關鍵字、全部 `!D!`/`!B!`/`!M!`/`[E]`/`sr_sts:...` 空格對齊，保留 `碎界樹`／`碎界树`／`Shattered Realms Tree` 正名 |
+| BaseMod / StS 靜態規則與公開邊界 | ✅ 通過 | 驗證全部 36 卡／10 遺物／3 藥水 `makeCopy()`、單數 `getPotionString`/`getUIString`、單一 `Gdx.net.openURI` 出口、無 `loadRegion()`、無敏感路徑／私有資訊／受版權保護 JAR（含 `dist/` 封裝包二進位掃描） |
+| `mod/` 實編譯與實機啟動 | ⏳ 待本機 JAR | 公開倉庫不附帶受版權保護遊戲 JAR，須由使用者備妥 `mod/lib/*.jar`（BaseMod `5.56.0`）後以 Maven 編譯並實機驗證（詳見 [`docs/publishing.md`](./docs/publishing.md)） |
 
 ---
 
 ## 相關連結與授權
 
-- 官方網站：<https://sr.hoshivel.com/?utm_source=sr_sts&utm_medium=readme>
+- 碎界官網：<https://sr.hoshivel.com/?utm_source=sr_sts&utm_medium=readme>
+- 網頁免登入試玩：<https://demo.sr.hoshivel.com/?utm_source=sr_sts&utm_medium=readme>
+- Hoshivel 入口：<https://hoshivel.com/?utm_source=sr_sts&utm_medium=readme>
 - 問題回報：<https://github.com/Hoshivel/sr-sts/issues>
 - 發布與實機驗證指南：[`docs/publishing.md`](./docs/publishing.md)
 - 授權條款：[Apache License 2.0](./LICENSE)

@@ -1,32 +1,58 @@
 {
-  "sr_sts:Flame": {
-    "NAME": "Flame",
+  "sr_sts:FrostMark": {
+    "NAME": "Frost Mark",
     "DESCRIPTIONS": [
-      "Elemental terrain. Reapplying Flame triggers Wildfire Spread. Collides with Vine or Frost."
+      "At #b3 stacks, freezes the target and triggers #yPermafrost #yShatter for heavy burst damage. Currently #b",
+      " stack(s)."
     ]
   },
-  "sr_sts:Frost": {
-    "NAME": "Frost",
+  "sr_sts:Wildfire": {
+    "NAME": "Wildfire",
     "DESCRIPTIONS": [
-      "Elemental terrain. Adds Frost stacks; 2 stacks freeze enemies, and further hits Shatter."
+      "Takes #b3 burn damage each turn and ignites adjacent zones when struck by Flame. #b",
+      " stack(s) remaining."
     ]
   },
-  "sr_sts:Wall": {
-    "NAME": "Wall",
+  "sr_sts:BriarRoot": {
+    "NAME": "Briar Root",
     "DESCRIPTIONS": [
-      "Structural barrier. Enemies pushed into a Wall suffer Rift Wall Slam and Vulnerable."
+      "Rooted in thorny vines, taking Bleed damage each turn and empowering Venom Pierce. #b",
+      " turn(s) remaining."
     ]
   },
-  "sr_sts:Vine": {
-    "NAME": "Vine",
+  "sr_sts:HighGround": {
+    "NAME": "High Ground",
     "DESCRIPTIONS": [
-      "Living thicket. Deals turn-end damage and detonates explosively when ignited by Flame."
+      "Attack cards deal #b+25% damage from elevated vantage (doubled for Shadow Blade). #b",
+      " turn(s) remaining."
     ]
   },
-  "sr_sts:SteamCloud": {
-    "NAME": "Steam Cloud",
+  "sr_sts:PhoenixEmber": {
+    "NAME": "Phoenix Ember",
     "DESCRIPTIONS": [
-      "Conjured when Flame meets Frost. Clears both terrains and applies Weak to enemies in the zone."
+      "Grants #b3 Block whenever Wildfire triggers and increases Wildfire damage. Once per combat, survives a fatal blow with solar rebirth. #b",
+      " stack(s)."
+    ]
+  },
+  "sr_sts:EternalFrost": {
+    "NAME": "Eternal Frost",
+    "DESCRIPTIONS": [
+      "At the start of each turn, lay Frost and apply #b",
+      " Frost Mark across occupied enemy zones."
+    ]
+  },
+  "sr_sts:ThornBulwark": {
+    "NAME": "Thorn Bulwark",
+    "DESCRIPTIONS": [
+      "Gain #b",
+      " Block whenever Briar Bind or Bleed deals damage, and grow Vine at Center Z2 each turn."
+    ]
+  },
+  "sr_sts:ShatteredTree": {
+    "NAME": "Shattered Realms Tree",
+    "DESCRIPTIONS": [
+      "Channeling the Shattered Realms Tree: gain #b+",
+      " damage and Block on every elemental reaction."
     ]
   }
 }

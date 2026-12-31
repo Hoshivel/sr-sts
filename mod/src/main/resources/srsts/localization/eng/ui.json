@@ -1,60 +1,78 @@
 {
   "sr_sts:AboutHub": {
     "TEXT": [
-      "Shattered Realms: Terrain Weaver v0.1.0",
-      "3-zone elemental terrain strip & 6 reactions",
+      "Shattered Realms: Terrain Weaver v1.0.0",
+      "5-zone elemental battlefield, elevation, 6 reactions, 36 cards, 10 relics, 3 potions & 8 Trials under the Shattered Realms Tree",
       "Play Web Demo",
-      "Official Site",
-      "sr-mc (Minecraft)",
-      "sr-mini (2D)",
-      "sr-wallpaper",
-      "GitHub Issues"
+      "Shattered Realms Site",
+      "Hoshivel Portal",
+      "GitHub Repo",
+      "Report Issues"
+    ]
+  },
+  "sr_sts:Config": {
+    "TEXT": [
+      "Enable Shared Colorless Card & Relic Pool (Opt-In)",
+      "Show 5-Zone Live Terrain Battlefield HUD & Preview",
+      "Enable 3 Elemental Potions in Run Pool",
+      "Reaction Codex (Next)",
+      "Trial Sandbox (Next Stage)",
+      "Run DFS Trial Verification"
     ]
   },
   "sr_sts:Overlay": {
     "TEXT": [
-      "Terrain Strip",
+      "5-Zone Terrain Battlefield",
       "STEAM",
-      "Trigger reactions across zones to chain bonus effects."
+      "PREVIEW",
+      "DMG",
+      "BLK",
+      "LETHAL!",
+      "HIGH +25%",
+      "CHASM -12"
     ]
   },
   "sr_sts:Zones": {
     "TEXT": [
-      "Left",
-      "Center",
-      "Right"
+      "Z0 Far Left",
+      "Z1 Left",
+      "Z2 Center",
+      "Z3 Right",
+      "Z4 Far Right"
+    ]
+  },
+  "sr_sts:Elevation": {
+    "TEXT": [
+      "CHASM (-1)",
+      "LOW (0)",
+      "HIGH (+1)"
+    ]
+  },
+  "sr_sts:Terrains": {
+    "TEXT": [
+      "CLEAR",
+      "FLAME",
+      "FROST",
+      "VINE",
+      "WALL",
+      "ASH",
+      "STORM"
     ]
   },
   "sr_sts:Reactions": {
     "TEXT": [
-      "Wildfire Spread",
-      "Vine Burn Detonation",
-      "Frost Freeze Shatter",
-      "Steam Cloud",
-      "Rift Wall Slam",
-      "Rift Edge Fall"
+      "Wildfire (Flame + Vine -> AoE Detonation & Spread)",
+      "Steam Meltdown (Flame + Frost -> Steam Veil + Vulnerable)",
+      "Permafrost Shatter (3x Frost -> Freeze + Burst Shatter)",
+      "Briar Bind (Rift into Vine -> Root + Bleed)",
+      "Wall Slam (Rift into Wall/Edge -> Stun + Heavy Damage)",
+      "Electrified Mist (Storm/Ash + Steam/Frost -> Chain Arc)"
     ]
   },
-  "sr_sts:Keywords": {
+  "sr_sts:Trials": {
     "TEXT": [
-      "Flame",
-      "flame,wildfire",
-      "Elemental terrain. Reapplying Flame spreads Wildfire to adjacent zones. Collides with Vine or Frost.",
-      "Frost",
-      "frost,shatter",
-      "Adds Frost stacks. At 2 stacks enemies freeze; the next Frost hit triggers Shatter.",
-      "Wall",
-      "wall",
-      "Structural barrier. Pushing an enemy into a Wall triggers Rift Wall Slam and Vulnerable.",
-      "Vine",
-      "vine,detonation",
-      "Deals damage each turn and triggers Vine Burn Detonation when struck by Flame.",
-      "Steam Cloud",
-      "steam",
-      "Formed when Flame collides with Frost. Clears both terrains and weakens enemies in the zone.",
-      "Rift",
-      "rift",
-      "Directional push effect that triggers Wall Slam against barriers or Edge Fall past zones 0 and 2."
+      "8-Stage Tactical Trials (24/24 Stars Verified)",
+      "Optimal Solution: "
     ]
   }
 }

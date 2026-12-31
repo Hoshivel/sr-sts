@@ -6,11 +6,11 @@
 
     <groupId>com.hoshivel</groupId>
     <artifactId>sr-sts-mod</artifactId>
-    <version>0.1.0</version>
+    <version>1.0.0</version>
     <packaging>jar</packaging>
 
     <name>Shattered Realms: Terrain Weaver</name>
-    <description>Slay the Spire Java 8 / ModTheSpire + BaseMod mod bridged to sr-sts-core.</description>
+    <description>Slay the Spire Java 8 / ModTheSpire + BaseMod mod bridged to sr-sts-core v1.0.0.</description>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -18,7 +18,7 @@
         <maven.compiler.target>1.8</maven.compiler.target>
         <sts.version>12-18-2022</sts.version>
         <mts.version>3.30.0</mts.version>
-        <basemod.version>5.5.0</basemod.version>
+        <basemod.version>5.56.0</basemod.version>
     </properties>
 
     <!--
@@ -54,14 +54,14 @@
         <dependency>
             <groupId>com.hoshivel</groupId>
             <artifactId>sr-sts-core</artifactId>
-            <version>0.1.0</version>
+            <version>1.0.0</version>
             <scope>system</scope>
-            <systemPath>${project.basedir}/../core/build/libs/sr-sts-core-0.1.0.jar</systemPath>
+            <systemPath>${project.basedir}/../core/build/libs/sr-sts-core-1.0.0.jar</systemPath>
         </dependency>
     </dependencies>
 
     <build>
-        <finalName>sr-sts-0.1.0</finalName>
+        <finalName>sr-sts-1.0.0</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

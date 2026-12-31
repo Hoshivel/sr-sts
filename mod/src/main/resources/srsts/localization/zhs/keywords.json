@@ -1,0 +1,82 @@
+[
+  {
+    "PROPER_NAME": "烈焰",
+    "NAMES": ["烈焰"],
+    "DESCRIPTION": "元素地形。与荆棘碰撞引爆野火，与寒霜碰撞触发蒸气熔解。"
+  },
+  {
+    "PROPER_NAME": "寒霜",
+    "NAMES": ["寒霜"],
+    "DESCRIPTION": "元素地形。累积霜印；与烈焰碰撞产生蒸气熔解，与雷暴或灰烬相连引爆带电迷雾。"
+  },
+  {
+    "PROPER_NAME": "荆棘",
+    "NAMES": ["荆棘"],
+    "DESCRIPTION": "蔓生地形。敌人被界跃推入时触发荆棘束缚，受烈焰引燃时爆燃为野火。"
+  },
+  {
+    "PROPER_NAME": "石墙",
+    "NAMES": ["石墙"],
+    "DESCRIPTION": "地形屏障。将敌人界跃推向石墙时触发撞墙（晕眩＋易伤＋高额伤害）。"
+  },
+  {
+    "PROPER_NAME": "灰烬",
+    "NAMES": ["灰烬"],
+    "DESCRIPTION": "炼金地形。接触蒸气帷幕或寒霜时导通带电迷雾连锁电弧。"
+  },
+  {
+    "PROPER_NAME": "雷暴",
+    "NAMES": ["雷暴"],
+    "DESCRIPTION": "高能雷电地形。贯穿所有相连的蒸气、寒霜、灰烬与雷暴槽位触发带电迷雾。"
+  },
+  {
+    "PROPER_NAME": "界跃",
+    "NAMES": ["界跃"],
+    "DESCRIPTION": "于 5 个战术槽位间位移推动敌人，可触发撞墙、荆棘束缚或深渊坠落。"
+  },
+  {
+    "PROPER_NAME": "高地",
+    "NAMES": ["高地", "high_ground"],
+    "DESCRIPTION": "高度 +1 优势，使攻击伤害提高 25%（暗影双刃加倍为 +50%）。"
+  },
+  {
+    "PROPER_NAME": "深渊",
+    "NAMES": ["深渊"],
+    "DESCRIPTION": "高度 -1 断崖地形。将敌人推入深渊造成 12 点坠渊伤害并施加 2 回合易伤。"
+  },
+  {
+    "PROPER_NAME": "野火",
+    "NAMES": ["野火"],
+    "DESCRIPTION": "烈焰＋荆棘反应：造成 10 点爆燃伤害并向相邻槽位蔓延烈焰。"
+  },
+  {
+    "PROPER_NAME": "蒸气熔解",
+    "NAMES": ["蒸气熔解", "steam_meltdown"],
+    "DESCRIPTION": "烈焰＋寒霜反应：清除双方地形、生成 2 回合蒸气帷幕并施加 2 层易伤与 1 层虚弱。"
+  },
+  {
+    "PROPER_NAME": "永冻碎裂",
+    "NAMES": ["永冻碎裂", "霜印", "permafrost_shatter"],
+    "DESCRIPTION": "3 层寒霜反应：冻结目标并爆发 14 点碎裂伤害。"
+  },
+  {
+    "PROPER_NAME": "荆棘束缚",
+    "NAMES": ["荆棘束缚", "蔓棘缠根", "briar_bind"],
+    "DESCRIPTION": "界跃推入荆棘：截停位移、造成 8 点伤害并施加蔓棘缠根与流血。"
+  },
+  {
+    "PROPER_NAME": "撞墙",
+    "NAMES": ["撞墙", "wall_slam"],
+    "DESCRIPTION": "界跃撞向石墙或边界：造成 10 点重击、晕眩 1 回合并施加 2 层易伤。"
+  },
+  {
+    "PROPER_NAME": "带电迷雾",
+    "NAMES": ["带电迷雾", "electrified_mist"],
+    "DESCRIPTION": "雷暴／灰烬＋蒸气／寒霜反应：沿所有相连导电槽位串联 9 点电弧伤害。"
+  },
+  {
+    "PROPER_NAME": "凤凰余烬",
+    "NAMES": ["凤凰余烬", "phoenix_ember"],
+    "DESCRIPTION": "每次野火触发获得 3 点格挡；每战可抵挡一次致死伤害并浴火重生。"
+  }
+]
