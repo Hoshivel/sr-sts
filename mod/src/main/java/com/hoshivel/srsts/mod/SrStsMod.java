@@ -1026,7 +1026,10 @@ public class SrStsMod implements
             awaitingFirstTurn = false;
             return;
         }
-        STUNNED_MOVES.wakeAll();
+        // An extra turn (Vault) skips the monsters' turn: whoever is stunned has yet to miss one.
+        if (!AbstractDungeon.getCurrRoom().skipMonsterTurn) {
+            STUNNED_MOVES.wakeAll();
+        }
         syncEnemiesWithDungeon();
         List<TurnTickEvent> ticks = BATTLEFIELD.advanceTurnWithEvents();
         applyTurnTickDamages(ticks);
