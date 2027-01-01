@@ -51,3 +51,11 @@ jobs:
 
       - name: Verify SHA256 checksums
         run: cd dist && sha256sum -c SHA256SUMS.txt
+
+  security:
+    needs: [verify]
+    uses: ./.github/workflows/security.yml
+    permissions:
+      contents: read
+      security-events: write
+      actions: read
