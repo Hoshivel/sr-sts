@@ -650,7 +650,9 @@ function verifyModApiInvariants() {
   assert(modSrc.includes("event.getPerTargetDamage()"), "SrStsMod must mirror reaction damage via event.getPerTargetDamage()");
   assert(modSrc.includes("BaseMod.addKeyword(MOD_ID,"), "SrStsMod must call 4-arg BaseMod.addKeyword(MOD_ID, ...)");
   assert(modSrc.includes("syncEnemyVitals("), "SrStsMod must sync live enemy HP/Block via syncEnemyVitals()");
-  assert(modSrc.includes("AbstractMonster.Intent.STUN"), "SrStsMod must apply STUN intent on Wall Slam and Permafrost Shatter");
+  const stunSrc = fs.readFileSync(path.join(modJavaRoot, "StunnedMoves.java"), "utf8");
+  assert(stunSrc.includes("AbstractMonster.Intent.STUN") && modSrc.includes("STUNNED_MOVES.stun("), "SrStsMod must apply STUN intent on Wall Slam and Permafrost Shatter");
+  assert(modSrc.includes("STUNNED_MOVES.wakeAll("), "SrStsMod must give stunned bosses their interrupted move back");
 
   console.log("[6/8] BaseMod / StS API invariants verified (36 cards, 10 relics, 3 potions, 8 powers, single openURI, makeCopy, 5 zones).");
 }
