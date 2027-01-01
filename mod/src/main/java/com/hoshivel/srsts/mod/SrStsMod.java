@@ -158,6 +158,7 @@ public class SrStsMod implements
     public static final String TRIALS_UI_ID = MOD_ID + ":Trials";
 
     private static final TerrainBattlefield BATTLEFIELD = new TerrainBattlefield();
+    private static final StunnedMoves STUNNED_MOVES = new StunnedMoves();
     private static boolean awaitingFirstTurn = true;
 
     private static int codexIndex = 0;
@@ -487,8 +488,7 @@ public class SrStsMod implements
             @Override
             public void update() {
                 if (!monster.isDeadOrEscaped()) {
-                    monster.setMove((byte) -1, AbstractMonster.Intent.STUN);
-                    monster.createIntent();
+                    STUNNED_MOVES.stun(monster);
                 }
                 this.isDone = true;
             }
@@ -997,6 +997,7 @@ public class SrStsMod implements
     @Override
     public void receiveOnBattleStart(AbstractRoom room) {
         BATTLEFIELD.reset();
+        STUNNED_MOVES.clear();
         awaitingFirstTurn = true;
         syncEnemiesWithDungeon();
 
@@ -1015,6 +1016,7 @@ public class SrStsMod implements
     @Override
     public void receivePostBattle(AbstractRoom room) {
         BATTLEFIELD.reset();
+        STUNNED_MOVES.clear();
         awaitingFirstTurn = true;
     }
 
@@ -1024,6 +1026,7 @@ public class SrStsMod implements
             awaitingFirstTurn = false;
             return;
         }
+        STUNNED_MOVES.wakeAll();
         syncEnemiesWithDungeon();
         List<TurnTickEvent> ticks = BATTLEFIELD.advanceTurnWithEvents();
         applyTurnTickDamages(ticks);
